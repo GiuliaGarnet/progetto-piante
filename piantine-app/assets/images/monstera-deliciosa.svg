@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#273d2d"/>
+      <stop offset="55%" stop-color="#35553e"/>
+      <stop offset="100%" stop-color="#1b2b20"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#92ba9b" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1b2b20" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leaf1" x1="150" y1="40" x2="430" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6da47c"/>
+      <stop offset="50%" stop-color="#437352"/>
+      <stop offset="100%" stop-color="#23422c"/>
+    </linearGradient>
+    <linearGradient id="leaf2" x1="80" y1="120" x2="290" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#588d67"/>
+      <stop offset="100%" stop-color="#1f3b27"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <rect width="600" height="450" fill="url(#glow)"/>
+  <circle cx="465" cy="92" r="44" fill="#e2ca89" opacity="0.16"/>
+  <circle cx="465" cy="92" r="24" fill="#e2ca89" opacity="0.22"/>
+  <path d="M165 450 C175 340 200 245 235 170" stroke="#2d4f37" stroke-width="10" stroke-linecap="round"/>
+  <path d="M350 450 C335 350 325 270 305 185" stroke="#24402d" stroke-width="9" stroke-linecap="round"/>
+  <!-- Secondary leaf left -->
+  <path d="M165 405 C115 390 75 345 78 282 C95 280 112 288 122 298 C92 272 82 238 98 198 C120 202 136 214 146 226 C126 190 132 146 168 120 C212 138 242 182 246 238 C222 244 202 252 192 264 C224 260 248 274 252 308 C226 318 206 322 194 334 C224 336 242 356 234 388 C206 402 185 408 165 405 Z" fill="url(#leaf2)"/>
+  <path d="M170 124 Q174 265 166 402" stroke="#8bb693" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+  <!-- Hero fenestrated Monstera leaf -->
+  <path d="M325 415 C250 402 195 346 196 276 C222 274 248 282 264 294 C218 264 204 222 222 174 C252 178 276 190 292 204 C258 160 264 106 318 68 C374 88 424 134 446 196 C418 204 396 216 382 232 C424 224 456 244 464 288 C430 302 404 308 386 324 C426 326 452 352 440 392 C402 414 362 420 325 415 Z" fill="url(#leaf1)"/>
+  <path d="M320 72 Q328 240 326 410" stroke="#9ec7a6" stroke-width="3.5" stroke-linecap="round" opacity="0.65"/>
+  <path d="M322 145 Q368 140 412 152" stroke="#9ec7a6" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+  <path d="M324 218 Q380 215 436 238" stroke="#9ec7a6" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+  <path d="M325 294 Q376 294 426 322" stroke="#9ec7a6" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+  <path d="M322 150 Q282 146 248 160" stroke="#9ec7a6" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+  <path d="M324 225 Q272 225 224 246" stroke="#9ec7a6" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+  <ellipse cx="288" cy="186" rx="8" ry="22" transform="rotate(-24 288 186)" fill="#243c2b"/>
+  <ellipse cx="362" cy="184" rx="8" ry="22" transform="rotate(24 362 184)" fill="#243c2b"/>
+  <ellipse cx="282" cy="264" rx="7" ry="19" transform="rotate(-18 282 264)" fill="#243c2b"/>
+  <ellipse cx="368" cy="266" rx="7" ry="19" transform="rotate(18 368 266)" fill="#243c2b"/>
+</svg>

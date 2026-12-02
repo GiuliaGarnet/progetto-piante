@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport">
+  <meta content="mobile_tab" name="shell-type">
+  <title>Botanical Tips — Plant Care &amp; Guides</title>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;600;700&amp;family=Nunito+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-secondary-fixed": "#1e1a13",
+            "inverse-on-surface": "#f5f0e8",
+            "primary-fixed-dim": "#8ecf9e",
+            "surface-variant": "#e4e0d8",
+            "on-primary-container": "#d8f0de",
+            "on-secondary": "#ffffff",
+            "surface-container-low": "#f5f1ea",
+            "on-tertiary": "#ffffff",
+            "primary-fixed": "#c8e8d0",
+            "outline-variant": "#c4c8bc",
+            "secondary-fixed-dim": "#d4ccbf",
+            "secondary-fixed": "#f0e8db",
+            "on-secondary-fixed-variant": "#4a4538",
+            "outline": "#74796e",
+            "tertiary-fixed": "#f8e0a8",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-fixed": "#002110",
+            "on-surface-variant": "#4a4e4a",
+            "tertiary-fixed-dim": "#dcc48e",
+            "on-error": "#ffffff",
+            "tertiary-container": "#c4a66a",
+            "on-surface": "#2e3230",
+            "surface": "#faf6f0",
+            "on-secondary-container": "#5e5548",
+            "inverse-surface": "#2e3230",
+            "surface-tint": "#4a7c59",
+            "background": "#faf6f0",
+            "secondary": "#6b6358",
+            "primary-container": "#78a886",
+            "error": "#b83230",
+            "surface-container": "#f0ece4",
+            "surface-container-highest": "#e4e0d8",
+            "inverse-primary": "#8ecf9e",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed-variant": "#554020",
+            "on-error-container": "#690005",
+            "on-background": "#2e3230",
+            "tertiary": "#705c30",
+            "on-tertiary-container": "#554020",
+            "on-tertiary-fixed": "#221a05",
+            "surface-bright": "#faf6f0",
+            "surface-container-high": "#eae6de",
+            "primary": "#4a7c59",
+            "error-container": "#ffdad8",
+            "surface-dim": "#dbd7cf",
+            "on-primary-fixed-variant": "#2a6038",
+            "secondary-container": "#f0e8db"
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+          fontFamily: {
+            "headline": ["Literata", "serif"],
+            "display": ["Literata", "serif"],
+            "body": ["Nunito Sans", "sans-serif"],
+            "label": ["Nunito Sans", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    @layer base {
+      html, body {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        font-family: 'Nunito Sans', sans-serif;
+      }
+      body {
+        overscroll-behavior: none;
+        min-height: max(884px, 100dvh);
+      }
+      .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); }
+      .pt-safe { padding-top: env(safe-area-inset-top, 0px); }
+      main > :first-child { margin-top: 0 !important; }
+      main > :last-child { margin-bottom: 0 !important; }
+    }
+    ::-webkit-scrollbar { display: none; }
+
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      vertical-align: middle;
+    }
+    .icon-filled {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    .bottom-nav-tab {
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+      touch-action: manipulation;
+      cursor: pointer;
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .bottom-nav-tab:active { transform: scale(0.88); }
+    .bottom-nav-tab svg, .bottom-nav-tab span {
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .bottom-nav-tab:active svg, .bottom-nav-tab:active span.material-symbols-outlined {
+      transform: scale(1.18) translateY(-2px) rotate(-4deg);
+    }
+
+    @keyframes modalSlideUp {
+      from { opacity: 0; transform: translateY(20px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .modal-animate {
+      animation: modalSlideUp 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface flex flex-col min-h-screen" style="background-color: rgb(236, 234, 228);">
+  <svg class="inline-defs-container" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"></svg>
+
+  <!-- Fixed Header -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-surface/80 backdrop-blur-xl pt-safe" style="background-color: rgba(236, 234, 228, 0.85);">
+    <div class="h-16 px-6 flex items-center justify-between max-w-2xl mx-auto">
+      <div class="flex items-center gap-2">
+        <span class="text-xl font-headline font-bold text-on-surface">Botanical Tips</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="savedDrawerBtn" type="button" aria-label="View saved tips and guides" class="relative h-9 px-3 rounded-full bg-surface-container-low text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1.5 text-xs font-bold shadow-sm">
+          <span class="material-symbols-outlined text-[16px] icon-filled text-primary">bookmarks</span>
+          <span id="savedCountLabel">0</span>
+        </button>
+        <button id="profileBtn" type="button" aria-label="Open botanical profile" class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm hover:opacity-90 transition-opacity">
+          <span class="material-symbols-outlined text-[18px]">person</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex flex-col relative w-full px-6 pt-20 pb-28 bg-surface flex-grow" style="background-color: rgb(236, 234, 228);">
+    <!-- Background Decorative Monstera SVGs -->
+    <div class="absolute inset-0 pointer-events-none overflow-hidden z-0">
+      <svg class="absolute -top-12 -right-20 w-80 h-80 opacity-20 text-primary pointer-events-none" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" style="transform: rotate(22deg);">
+        <defs>
+          <linearGradient id="monsteraTopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3E684B" stop-opacity="0.85"></stop>
+            <stop offset="50%" stop-color="#4A7C59" stop-opacity="0.75"></stop>
+            <stop offset="100%" stop-color="#22402B" stop-opacity="0.9"></stop>
+          </linearGradient>
+          <linearGradient id="veinTop" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#1B3322"></stop>
+            <stop offset="100%" stop-color="#112216"></stop>
+          </linearGradient>
+        </defs>
+        <path d="M200 370 C190 280 185 160 200 25 C240 38 290 65 315 120 C295 126 275 128 262 120 C302 146 332 172 335 212 C308 212 284 203 275 188 C308 225 321 265 308 312 C284 305 265 285 254 258 C267 305 254 345 200 370 Z" fill="url(#monsteraTopGrad)"></path>
+        <path d="M200 370 C190 280 185 160 200 25 C160 38 110 65 85 120 C105 126 125 128 138 120 C98 146 68 172 65 212 C92 212 116 203 125 188 C92 225 79 265 92 312 C116 305 135 285 146 258 C133 305 146 345 200 370 Z" fill="url(#monsteraTopGrad)" opacity="0.95"></path>
+        <path d="M200 375 C194 260 194 130 200 22" stroke="url(#veinTop)" stroke-width="4.5" stroke-linecap="round"></path>
+        <path d="M198 105 C232 90 272 95 298 108" stroke="url(#veinTop)" stroke-width="2.2" stroke-linecap="round"></path>
+        <path d="M197 165 C237 152 286 169 316 192" stroke="url(#veinTop)" stroke-width="2.2" stroke-linecap="round"></path>
+        <path d="M197 232 C229 225 273 249 295 285" stroke="url(#veinTop)" stroke-width="2.2" stroke-linecap="round"></path>
+        <path d="M202 105 C168 90 128 95 102 108" stroke="url(#veinTop)" stroke-width="2.2" stroke-linecap="round"></path>
+        <path d="M203 165 C163 152 114 169 84 192" stroke="url(#veinTop)" stroke-width="2.2" stroke-linecap="round"></path>
+        <path d="M203 232 C171 225 127 249 105 285" stroke="url(#veinTop)" stroke-width="2.2" stroke-linecap="round"></path>
+        <ellipse cx="232" cy="138" rx="21" ry="6.5" transform="rotate(24 232 138)" fill="rgb(236, 234, 228)"></ellipse>
+        <ellipse cx="250" cy="198" rx="24" ry="8" transform="rotate(18 250 198)" fill="rgb(236, 234, 228)"></ellipse>
+        <ellipse cx="236" cy="258" rx="19" ry="6.5" transform="rotate(-4 236 258)" fill="rgb(236, 234, 228)"></ellipse>
+        <ellipse cx="168" cy="138" rx="21" ry="6.5" transform="rotate(-24 168 138)" fill="rgb(236, 234, 228)"></ellipse>
+        <ellipse cx="150" cy="198" rx="24" ry="8" transform="rotate(-18 150 198)" fill="rgb(236, 234, 228)"></ellipse>
+        <ellipse cx="164" cy="258" rx="19" ry="6.5" transform="rotate(4 164 258)" fill="rgb(236, 234, 228)"></ellipse>
+      </svg>
+
+      <svg class="absolute top-1/3 -left-20 w-72 h-72 opacity-20 text-primary pointer-events-none" viewBox="0 0 360 360" fill="none" xmlns="http://www.w3.org/2000/svg" style="transform: rotate(-35deg);">
+        <defs>
+          <linearGradient id="monsteraMidGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#578563" stop-opacity="0.75"></stop>
+            <stop offset="100%" stop-color="#2C4F35" stop-opacity="0.85"></stop>
+          </linearGradient>
+        </defs>
+        <path d="M180 336 C171 252 166 144 180 24 C216 36 261 60 283 108 C265 113 247 115 235 108 C271 131 298 155 301 191 C277 191 255 183 247 169 C277 202 289 238 277 281 C255 275 238 257 228 233 C240 275 228 311 180 336 Z" fill="url(#monsteraMidGrad)"></path>
+        <path d="M180 336 C171 252 166 144 180 24 C144 36 99 60 77 108 C95 113 113 115 125 108 C89 131 62 155 59 191 C83 191 105 183 113 169 C83 202 71 238 83 281 C105 275 122 257 132 233 C120 275 132 311 180 336 Z" fill="url(#monsteraMidGrad)" opacity="0.9"></path>
+        <path d="M180 342 C174 240 174 120 180 21" stroke="#1B3823" stroke-width="4" stroke-linecap="round"></path>
+        <path d="M179 102 C210 88 246 92 270 104" stroke="#1B3823" stroke-width="2" stroke-linecap="round"></path>
+        <path d="M178 156 C214 144 258 160 285 180" stroke="#1B3823" stroke-width="2" stroke-linecap="round"></path>
+        <path d="M178 216 C206 210 246 231 266 264" stroke="#1B3823" stroke-width="2" stroke-linecap="round"></path>
+        <ellipse cx="213" cy="132" rx="19" ry="6" transform="rotate(24 213 132)" fill="rgb(236, 234, 228)"></ellipse>
+        <ellipse cx="225" cy="186" rx="21" ry="7" transform="rotate(18 225 186)" fill="rgb(236, 234, 228)"></ellipse>
+        <ellipse cx="147" cy="132" rx="19" ry="6" transform="rotate(-24 147 132)" fill="rgb(236, 234, 228)"></ellipse>
+        <ellipse cx="135" cy="186" rx="21" ry="7" transform="rotate(-18 135 186)" fill="rgb(236, 234, 228)"></ellipse>
+      </svg>
+
+      <svg class="absolute -bottom-16 -right-20 w-80 h-80 opacity-20 text-primary pointer-events-none" viewBox="0 0 380 380" fill="none" xmlns="http://www.w3.org/2000/svg" style="transform: rotate(32deg);">
+        <defs>
+          <linearGradient id="monsteraBottomGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#426E4F" stop-opacity="0.7"></stop>
+            <stop offset="100%" stop-color="#1F3D27" stop-opacity="0.85"></stop>
+          </linearGradient>
+        </defs>
+        <path d="M190 355 C180 266 175 152 190 25 C228 38 276 63 300 114 C280 120 261 122 248 114 C286 139 315 164 318 202 C293 202 270 193 261 179 C293 214 305 252 293 297 C270 290 252 271 241 245 C254 290 241 328 190 355 Z" fill="url(#monsteraBottomGrad)"></path>
+        <path d="M190 355 C180 266 175 152 190 25 C152 38 104 63 80 114 C100 120 119 122 132 114 C94 139 65 164 62 202 C87 202 110 193 119 179 C87 214 75 252 87 297 C110 290 128 271 139 245 C126 290 139 328 190 355 Z" fill="url(#monsteraBottomGrad)" opacity="0.95"></path>
+        <path d="M190 361 C184 253 184 127 190 22" stroke="#1A3622" stroke-width="4" stroke-linecap="round"></path>
+        <path d="M188 108 C221 93 259 97 285 110" stroke="#1A3622" stroke-width="2" stroke-linecap="round"></path>
+        <path d="M187 165 C225 152 272 169 301 190" stroke="#1A3622" stroke-width="2" stroke-linecap="round"></path>
+        <path d="M187 228 C217 221 259 243 280 278" stroke="#1A3622" stroke-width="2" stroke-linecap="round"></path>
+        <ellipse cx="225" cy="140" rx="20" ry="6.5" transform="rotate(24 225 140)" fill="rgb(236, 234, 228)"></ellipse>
+        <ellipse cx="238" cy="197" rx="22" ry="7.5" transform="rotate(18 238 197)" fill="rgb(236, 234, 228)"></ellipse>
+        <ellipse cx="155" cy="140" rx="20" ry="6.5" transform="rotate(-24 155 140)" fill="rgb(236, 234, 228)"></ellipse>
+        <ellipse cx="142" cy="197" rx="22" ry="7.5" transform="rotate(-18 142 197)" fill="rgb(236, 234, 228)"></ellipse>
+      </svg>
+
+      <svg class="absolute -bottom-16 -left-20 w-76 h-76 opacity-20 text-primary pointer-events-none" viewBox="0 0 360 360" fill="none" xmlns="http://www.w3.org/2000/svg" style="transform: rotate(-24deg);">
+        <path d="M180 336 C171 252 166 144 180 24 C216 36 261 60 283 108 C265 113 247 115 235 108 C271 131 298 155 301 191 C277 191 255 183 247 169 C277 202 289 238 277 281 C255 275 238 257 228 233 C240 275 228 311 180 336 Z" fill="url(#monsteraBottomGrad)" opacity="0.7"></path>
+        <path d="M180 336 C171 252 166 144 180 24 C144 36 99 60 77 108 C95 113 113 115 125 108 C89 131 62 155 59 191 C83 191 105 183 113 169 C83 202 71 238 83 281 C105 275 122 257 132 233 C120 275 132 311 180 336 Z" fill="url(#monsteraBottomGrad)" opacity="0.65"></path>
+        <path d="M180 342 C174 240 174 120 180 21" stroke="#1B3823" stroke-width="3.5" stroke-linecap="round"></path>
+        <ellipse cx="213" cy="132" rx="19" ry="6" transform="rotate(24 213 132)" fill="rgb(236, 234, 228)"></ellipse>
+        <ellipse cx="225" cy="186" rx="20" ry="6.5" transform="rotate(18 225 186)" fill="rgb(236, 234, 228)"></ellipse>
+        <ellipse cx="147" cy="132" rx="19" ry="6" transform="rotate(-24 147 132)" fill="rgb(236, 234, 228)"></ellipse>
+        <ellipse cx="135" cy="186" rx="20" ry="6.5" transform="rotate(-18 135 186)" fill="rgb(236, 234, 228)"></ellipse>
+      </svg>
+    </div>
+
+    <div class="flex flex-col w-full max-w-2xl mx-auto gap-6 relative z-10">
+      <!-- Top Greeting & Seasonal Banner -->
+      <section class="flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <span id="seasonEyebrow" class="text-xs uppercase tracking-wider font-bold text-primary">Current Season: Autumn</span>
+            <h2 class="text-2xl font-headline font-bold text-on-surface">Botanical Care Tips</h2>
+          </div>
+          <button id="cycleSeasonBtn" type="button" title="Switch season advisory" class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-tertiary shadow-sm hover:bg-primary-fixed/40 transition-colors flex-shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"></path><path d="M12 8C12 4 8 3 5 4C4 7 6 11 12 11"></path><path d="M12 8C12 4 16 3 19 4C20 7 18 11 12 11"></path></svg>
+          </button>
+        </div>
+
+        <!-- Interactive Season Switcher Pills -->
+        <div id="seasonPills" class="flex items-center gap-2 overflow-x-auto pb-1" role="tablist" aria-label="Select season"></div>
+
+        <!-- Seasonal Highlight Card -->
+        <div class="relative overflow-hidden rounded-xl bg-surface-container-low p-6 shadow-sm flex flex-col gap-4">
+          <div class="absolute -right-6 -bottom-6 w-32 h-32 rounded-full bg-primary-fixed/20 pointer-events-none"></div>
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-tertiary">
+              <span id="seasonIcon" class="material-symbols-outlined icon-filled">wb_sunny</span>
+              <span id="seasonTitle" class="text-xs font-bold tracking-wide uppercase">Autumn Light Advisory</span>
+            </div>
+            <span id="seasonTag" class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-primary/10 text-primary">50cm window rule</span>
+          </div>
+          <p id="seasonBody" class="text-sm text-on-surface-variant leading-relaxed">
+            Days are getting shorter. Move your tropical plants within 50cm of south-facing windows to maximize sunlight without scorching foliage.
+          </p>
+          <div class="flex items-center justify-between pt-2">
+            <span id="seasonUpdated" class="text-xs text-secondary font-semibold">Updated today</span>
+            <button id="saveSeasonTipBtn" type="button" class="text-xs font-bold text-primary flex items-center gap-1 hover:opacity-80 transition-opacity px-2.5 py-1.5 rounded-lg bg-primary/10">
+              <span id="saveSeasonTipText">Save tip</span>
+              <span id="saveSeasonTipIcon" class="material-symbols-outlined text-sm">bookmark</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Priority Notifications for Special Plants -->
+      <section class="flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h3 class="text-lg font-headline font-bold text-on-surface">Plant Care Alerts</h3>
+          <span id="alertsProgress" class="text-xs text-secondary font-semibold">0/2 checked</span>
+        </div>
+        <div id="alertsList" class="flex flex-col gap-3"></div>
+      </section>
+
+      <!-- Interactive Soil & Care Guides Grid -->
+      <section class="flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <h3 class="text-lg font-headline font-bold text-on-surface">Guides &amp; Tricks</h3>
+          <span id="guidesCount" class="text-xs text-secondary font-semibold">3 guides available</span>
+        </div>
+
+        <!-- Search & Category Filter Bar -->
+        <div class="flex flex-col gap-2.5">
+          <div class="relative">
+            <span class="material-symbols-outlined text-[18px] text-secondary absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+            <input id="guideSearchInput" type="search" placeholder="Search soil mix, watering, moss poles..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-surface-container-low text-sm text-on-surface placeholder:text-secondary/70 border border-outline-variant/40 focus:outline-none focus:border-primary transition-colors">
+          </div>
+          <div id="guideFilterPills" class="flex items-center gap-2 overflow-x-auto pb-1"></div>
+        </div>
+
+        <div id="guidesGrid" class="grid grid-cols-1 gap-4"></div>
+      </section>
+
+      <!-- Quick Botanical Tip of the Day -->
+      <section class="mb-2 rounded-xl bg-secondary-fixed/60 p-5 flex items-center gap-4 shadow-sm">
+        <div class="w-10 h-10 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center flex-shrink-0">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"></path><path d="M12 8C12 4 8 3 5 4C4 7 6 11 12 11"></path><path d="M12 8C12 4 16 3 19 4C20 7 18 11 12 11"></path></svg>
+        </div>
+        <div class="flex flex-col flex-grow min-w-0">
+          <div class="flex items-center justify-between gap-2">
+            <span id="quickTipCounter" class="text-xs font-bold text-on-secondary-fixed-variant uppercase">Quick Pro Tip · 1/5</span>
+            <div class="flex items-center gap-1">
+              <button id="saveQuickTipBtn" type="button" aria-label="Save quick tip" class="p-1.5 rounded-lg text-on-secondary-fixed-variant hover:bg-on-secondary-fixed/10 transition-colors">
+                <span id="saveQuickTipIcon" class="material-symbols-outlined text-[18px]">bookmark</span>
+              </button>
+              <button id="nextQuickTipBtn" type="button" aria-label="Next pro tip" class="p-1.5 rounded-lg text-on-secondary-fixed-variant hover:bg-on-secondary-fixed/10 transition-colors flex items-center gap-0.5 text-xs font-bold">
+                <span class="material-symbols-outlined text-[18px]">autorenew</span>
+              </button>
+            </div>
+          </div>
+          <p id="quickTipText" class="text-xs text-on-secondary-fixed mt-1 leading-relaxed">
+            Wipe leaves regularly with a damp microfiber cloth: you will boost photosynthesis by 15% and keep pests away.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Interactive Modal Overlay (Guide Reader / Saved Drawer / Profile) -->
+  <div id="modalBackdrop" class="fixed inset-0 z-50 hidden bg-on-surface/45 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div id="modalSheet" class="modal-animate w-full sm:max-w-lg max-h-[88dvh] bg-surface-container-low rounded-t-xl sm:rounded-xl shadow-2xl flex flex-col overflow-hidden">
+      <div id="modalHeader" class="px-5 py-4 border-b border-outline-variant/30 flex items-center justify-between gap-3 bg-surface-container-low">
+        <div class="min-w-0">
+          <span id="modalEyebrow" class="text-[11px] font-bold uppercase tracking-wider text-primary block">Botanical Guide</span>
+          <h3 id="modalTitle" class="text-lg font-headline font-bold text-on-surface truncate">Title</h3>
+        </div>
+        <button id="closeModalBtn" type="button" aria-label="Close modal" class="w-9 h-9 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center hover:opacity-80 transition-opacity flex-shrink-0">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <div id="modalBody" class="overflow-y-auto p-5 flex flex-col gap-4"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBanner" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200 px-4 py-2.5 rounded-full bg-inverse-surface text-inverse-on-surface text-xs font-bold shadow-lg flex items-center gap-2 whitespace-nowrap">
+    <span id="toastIcon" class="material-symbols-outlined text-[16px] text-primary-fixed">check_circle</span>
+    <span id="toastMessage">Saved!</span>
+  </div>
+
+  <!-- Fixed Bottom Navigation -->
+  <nav class="fixed bottom-0 inset-x-0 z-40 pb-safe bg-surface/90 backdrop-blur-xl border-t border-outline-variant/20" data-active-classes="text-primary font-bold" style="background-color: rgba(236, 234, 228, 0.92);">
+    <div class="flex justify-around items-center h-20 px-4 max-w-2xl mx-auto">
+      <a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all bottom-nav-tab" data-path="home" data-label="Home" href="#">
+        <span class="material-symbols-outlined">home</span>
+        <span class="text-xs">Home</span>
+      </a>
+      <a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all bottom-nav-tab" data-path="statistiche" data-label="Stats" href="#">
+        <span class="material-symbols-outlined">bar_chart</span>
+        <span class="text-xs">Stats</span>
+      </a>
+      <a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all bottom-nav-tab" data-path="diagnosi-foto" data-label="Diagnosis" href="#">
+        <span class="material-symbols-outlined">photo_camera</span>
+        <span class="text-xs">Diagnosis</span>
+      </a>
+      <a aria-current="page" class="flex flex-col items-center justify-center gap-1 w-16 h-16 transition-all text-primary font-bold bottom-nav-tab" data-path="consigli" data-label="Tips" href="#">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"></path><path d="M12 8C12 4 8 3 5 4C4 7 6 11 12 11"></path><path d="M12 8C12 4 16 3 19 4C20 7 18 11 12 11"></path></svg>
+        <span class="text-xs">Tips</span>
+      </a>
+      <a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all bottom-nav-tab" data-path="lore" data-label="Lore" href="#">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+        <span class="text-xs">Lore</span>
+      </a>
+    </div>
+  </nav>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'botanical_tips_state_v1';
+
+      const SEASONS = {
+        spring: {
+          id: 'spring',
+          label: 'Spring',
+          icon: 'eco',
+          title: 'Spring Growth Surge',
+          tag: 'Resume fertilizing',
+          body: 'New shoots are waking up. Restart balanced liquid fertilizer at half strength every 2–3 weeks and inspect rootbound pots for gentle repotting.',
+          updated: 'Seasonal guide · Active growth'
+        },
+        summer: {
+          id: 'summer',
+          label: 'Summer',
+          icon: 'light_mode',
+          title: 'Summer Heat & Hydration',
+          tag: 'Filter noon glare',
+          body: 'High sun intensity can scorch variegated leaves. Pull sensitive aroids 60–90cm back from south/west glass or diffuse light with sheer curtains.',
+          updated: 'Seasonal guide · Peak sun'
+        },
+        autumn: {
+          id: 'autumn',
+          label: 'Autumn',
+          icon: 'wb_sunny',
+          title: 'Autumn Light Advisory',
+          tag: '50cm window rule',
+          body: 'Days are getting shorter. Move your tropical plants within 50cm of south-facing windows to maximize sunlight without scorching foliage.',
+          updated: 'Updated today'
+        },
+        winter: {
+          id: 'winter',
+          label: 'Winter',
+          icon: 'ac_unit',
+          title: 'Winter Dormancy Guard',
+          tag: 'Cut watering by 30%',
+          body: 'Cooler temperatures and dry radiators slow evaporation. Let the top half of substrate dry before watering and keep foliage away from cold drafts.',
+          updated: 'Seasonal guide · Rest phase'
+        }
+      };
+
+      const ALERTS = [
+        {
+          id: 'thai-constellation',
+          species: 'Monstera Thai Constellation',
+          title: 'Variegation & Light Check',
+          summary: 'White sections require bright filtered light to prevent browning and reversion. Reduce direct watering as cooler weather approaches.',
+          icon: 'auto_awesome',
+          tone: 'primary',
+          metrics: ['Light: 400–800 FC', 'Water: Top 5cm dry', 'Soil: Extra chunky'],
+          checklist: [
+            'Place within bright indirect light so cream sectors keep photosynthesizing',
+            'Wait until top 5cm of chunky mix is dry before watering deeply',
+            'Check underside of leaves for early thrips or spider mites'
+          ]
+        },
+        {
+          id: 'philodendrons',
+          species: 'Philodendrons (Pink Princess / Verrucosum)',
+          title: 'Humidity & Moss Poles',
+          summary: 'Maintain humidity above 60% to prevent new emergent leaves from sticking in the sheath. Keep moss poles consistently moist.',
+          icon: 'potted_plant',
+          tone: 'tertiary',
+          metrics: ['Humidity: 60–75%', 'Pole: Evenly damp', 'Temp: 19–25°C'],
+          checklist: [
+            'Verify ambient hygrometer reads 60% or higher near climbing stems',
+            'Slow-drip water from top of moss pole to hydrate aerial roots',
+            'Gently wrap a damp cloth around stuck unfurling leaves (never force them)'
+          ]
+        }
+      ];
+
+      const GUIDES = [
+        {
+          id: 'chunky-soil-mix',
+          category: 'Soil',
+          badge: 'Chunky Soil Mix',
+          title: 'The Secret of Chunky Aroid Mix',
+          readTime: '4 min read',
+          image: './images/chunky-soil-mix.jpg',
+          alt: 'Close up of rich chunky soil mix with perlite, orchid bark, and dark peat moss, natural earthy tones, warm soft lighting, botanical photography style',
+          summary: 'For aroids like Monsteras and Philodendrons, craft a fast-draining substrate mixing 40% peat, 30% pine bark, 20% perlite, and 10% activated charcoal.',
+          steps: [
+            'Use 40% coco coir or peat moss as a gentle moisture-retaining base.',
+            'Add 30% medium orchid pine bark to create oxygen pockets around thick roots.',
+            'Blend 20% coarse perlite or pumice to prevent compaction over time.',
+            'Finish with 10% horticultural charcoal to absorb impurities and keep the mix sweet.'
+          ],
+          toolType: 'soil-calculator'
+        },
+        {
+          id: 'mindful-watering',
+          category: 'Watering',
+          badge: 'Mindful Watering',
+          title: 'The Finger & Pot Weight Test',
+          readTime: '3 min read',
+          image: './images/mindful-watering.jpg',
+          alt: 'Gentle water droplets falling onto a vibrant green tropical leaf, soft morning sunlight filtering through, macro photography, calming earthy palette',
+          summary: 'Never water on a rigid schedule. Insert your finger 2 inches into soil: if dry, water deeply until runoff drains thoroughly.',
+          steps: [
+            'Lift the nursery pot right after watering so you memorize its heavy, hydrated weight.',
+            'Before watering again, push a clean finger 5cm (2 inches) into the mix.',
+            'If it feels cool and damp, wait 2–3 days and recheck.',
+            'When dry, water slowly around the rim until 15% drains out the bottom holes, then empty the saucer.'
+          ],
+          toolType: 'watering-checker'
+        },
+        {
+          id: 'moss-pole-care',
+          category: 'Climbing',
+          badge: 'Climbing & Roots',
+          title: 'Moss Poles & Aerial Root Training',
+          readTime: '5 min read',
+          image: './images/moss-pole-care.jpg',
+          alt: 'Close up of a lush Monstera climbing a damp sphagnum moss pole with healthy aerial roots, warm soft indoor natural light, terracotta pot in background',
+          summary: 'Guide aerial roots directly into damp sphagnum moss to unlock larger, more fenestrated leaves and sturdy upright stems.',
+          steps: [
+            'Position the moss pole behind the main stem (opposite the leaf petioles) so nodes press against the moss.',
+            'Secure the stem—not the leaf petiole—using soft plant velcro.',
+            'Invert a perforated water bottle on top of the pole once a week for a slow, even soak.',
+            'Gently tuck emerging aerial roots into the moist moss layer so they anchor and feed.'
+          ],
+          toolType: 'pole-checker'
+        }
+      ];
+
+      const PRO_TIPS = [
+        {
+          id: 'wipe-leaves',
+          text: 'Wipe leaves regularly with a damp microfiber cloth: you will boost photosynthesis by 15% and keep pests away.'
+        },
+        {
+          id: 'tepid-water',
+          text: 'Use room-temperature filtered or rested tap water. Ice-cold water shocks tropical root hairs and causes leaf spotting.'
+        },
+        {
+          id: 'rotate-pots',
+          text: 'Give potted plants a quarter-turn every Sunday so stems grow upright instead of leaning sharply toward the window.'
+        },
+        {
+          id: 'drainage-check',
+          text: 'Never let nursery pots sit in standing saucer water for more than 15 minutes—roots need oxygen as much as moisture.'
+        },
+        {
+          id: 'quarantine-new',
+          text: 'Keep newly bought plants separated by at least 2 meters for 14 days to protect your collection from hidden hitchhiking pests.'
+        }
+      ];
+
+      const defaultState = {
+        season: 'autumn',
+        lightEnv: 'Bright Indirect',
+        savedItems: [], // { type: 'season'|'guide'|'quicktip', id, title, subtitle }
+        checkedAlerts: {}, // { [alertId]: string[] of checked indexes }
+        completedGuides: [],
+        activeCategory: 'All',
+        quickTipIndex: 0
+      };
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return structuredClone(defaultState);
+          const parsed = JSON.parse(raw);
+          return {
+            ...structuredClone(defaultState),
+            ...parsed,
+            savedItems: Array.isArray(parsed.savedItems) ? parsed.savedItems : [],
+            checkedAlerts: parsed.checkedAlerts && typeof parsed.checkedAlerts === 'object' ? parsed.checkedAlerts : {},
+            completedGuides: Array.isArray(parsed.completedGuides) ? parsed.completedGuides : []
+          };
+        } catch {
+          return structuredClone(defaultState);
+        }
+      }
+
+      let state = loadState();
+      let toastTimer = null;
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch {
+          // Ignore storage quota errors in restricted modes
+        }
+      }
+
+      function showToast(message, icon = 'check_circle') {
+        const banner = document.getElementById('toastBanner');
+        const msgEl = document.getElementById('toastMessage');
+        const iconEl = document.getElementById('toastIcon');
+        msgEl.textContent = message;
+        iconEl.textContent = icon;
+        banner.classList.remove('opacity-0', 'translate-y-2');
+        banner.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          banner.classList.add('opacity-0', 'translate-y-2');
+          banner.classList.remove('opacity-100', 'translate-y-0');
+        }, 2400);
+      }
+
+      function isSaved(type, id) {
+        return state.savedItems.some((item) => item.type === type && item.id === id);
+      }
+
+      function toggleSavedItem(item) {
+        const idx = state.savedItems.findIndex((x) => x.type === item.type && x.id === item.id);
+        if (idx >= 0) {
+          state.savedItems.splice(idx, 1);
+          showToast('Removed from saved tips', 'bookmark_remove');
+        } else {
+          state.savedItems.push(item);
+          showToast('Saved to your botanical list', 'bookmark_added');
+        }
+        saveState();
+        renderSavedCount();
+        renderSeason();
+        renderGuides();
+        renderQuickTip();
+      }
+
+      function renderSavedCount() {
+        document.getElementById('savedCountLabel').textContent = String(state.savedItems.length);
+      }
+
+      function renderSeason() {
+        const season = SEASONS[state.season] || SEASONS.autumn;
+        document.getElementById('seasonEyebrow').textContent = `Current Season: ${season.label}`;
+        document.getElementById('seasonIcon').textContent = season.icon;
+        document.getElementById('seasonTitle').textContent = season.title;
+        document.getElementById('seasonTag').textContent = season.tag;
+        document.getElementById('seasonBody').textContent = season.body;
+        document.getElementById('seasonUpdated').textContent = season.updated;
+
+        const saved = isSaved('season', season.id);
+        const btnText = document.getElementById('saveSeasonTipText');
+        const btnIcon = document.getElementById('saveSeasonTipIcon');
+        btnText.textContent = saved ? 'Saved' : 'Save tip';
+        btnIcon.classList.toggle('icon-filled', saved);
+
+        const pillsEl = document.getElementById('seasonPills');
+        pillsEl.innerHTML = Object.values(SEASONS).map((s) => {
+          const active = s.id === season.id;
+          return `<button type="button" data-season="${s.id}" role="tab" aria-selected="${active}" class="px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap transition-all ${
+            active
+              ? 'bg-primary text-on-primary shadow-sm'
+              : 'bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high'
+          }">${s.label}</button>`;
+        }).join('');
+      }
+
+      let expandedAlertId = null;
+
+      function renderAlerts() {
+        const listEl = document.getElementById('alertsList');
+        let checkedAlertsCount = 0;
+
+        listEl.innerHTML = ALERTS.map((alert) => {
+          const checkedIndices = state.checkedAlerts[alert.id] || [];
+          const allDone = checkedIndices.length === alert.checklist.length;
+          if (allDone) checkedAlertsCount += 1;
+          const isExpanded = expandedAlertId === alert.id;
+          const iconBg = alert.tone === 'primary' ? 'bg-primary/10 text-primary' : 'bg-tertiary/10 text-tertiary';
+          const labelTone = alert.tone === 'primary' ? 'text-primary' : 'text-tertiary';
+          const dotColor = allDone ? 'bg-primary' : (alert.tone === 'primary' ? 'bg-tertiary' : 'bg-primary');
+
+          return `
+            <div class="rounded-xl bg-surface-container transition-all hover:shadow-md overflow-hidden" data-alert-card="${alert.id}">
+              <button type="button" data-toggle-alert="${alert.id}" class="w-full text-left flex items-start gap-4 p-4 cursor-pointer">
+                <div class="w-12 h-12 rounded-xl ${iconBg} flex items-center justify-center flex-shrink-0">
+                  <span class="material-symbols-outlined icon-filled">${alert.icon}</span>
+                </div>
+                <div class="flex flex-col flex-grow min-w-0">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-xs font-bold ${labelTone} uppercase tracking-wide truncate">${alert.species}</span>
+                    <div class="flex items-center gap-1.5 flex-shrink-0">
+                      ${allDone
+                        ? '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-primary/15 text-primary">Done</span>'
+                        : `<span class="w-2 h-2 rounded-full ${dotColor}"></span>`
+                      }
+                      <span class="material-symbols-outlined text-[18px] text-secondary transition-transform ${isExpanded ? 'rotate-180' : ''}">expand_more</span>
+                    </div>
+                  </div>
+                  <h4 class="text-base font-bold text-on-surface truncate">${alert.title}</h4>
+                  <p class="text-xs text-on-surface-variant ${isExpanded ? '' : 'line-clamp-2'} mt-1 leading-relaxed">${alert.summary}</p>
+                </div>
+              </button>
+              ${isExpanded ? `
+                <div class="px-4 pb-4 pt-1 border-t border-outline-variant/25 flex flex-col gap-3">
+                  <div class="flex flex-wrap gap-1.5 pt-2">
+                    ${alert.metrics.map((m) => `<span class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant">${m}</span>`).join('')}
+                  </div>
+                  <div class="flex flex-col gap-2">
+                    ${alert.checklist.map((step, idx) => {
+                      const checked = checkedIndices.includes(idx);
+                      return `
+                        <label class="flex items-start gap-2.5 p-2.5 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container-high/60 transition-colors">
+                          <input type="checkbox" data-alert-check="${alert.id}" data-step-idx="${idx}" ${checked ? 'checked' : ''} class="mt-0.5 accent-[#4a7c59] w-4 h-4 rounded">
+                          <span class="text-xs leading-relaxed ${checked ? 'line-through text-secondary' : 'text-on-surface'}">${step}</span>
+                        </label>
+                      `;
+                    }).join('')}
+                  </div>
+                </div>
+              ` : ''}
+            </div>
+          `;
+        }).join('');
+
+        document.getElementById('alertsProgress').textContent = `${checkedAlertsCount}/${ALERTS.length} checked`;
+      }
+
+      function renderGuides() {
+        const categories = ['All', 'Soil', 'Watering', 'Climbing'];
+        const filterEl = document.getElementById('guideFilterPills');
+        filterEl.innerHTML = categories.map((cat) => {
+          const active = state.activeCategory === cat;
+          return `<button type="button" data-filter-cat="${cat}" class="px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap transition-all ${
+            active
+              ? 'bg-on-surface text-inverse-on-surface shadow-sm'
+              : 'bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high'
+          }">${cat}</button>`;
+        }).join('');
+
+        const query = (document.getElementById('guideSearchInput').value || '').trim().toLowerCase();
+        const filtered = GUIDES.filter((g) => {
+          const matchesCat = state.activeCategory === 'All' || g.category === state.activeCategory;
+          const matchesQuery = !query ||
+            g.title.toLowerCase().includes(query) ||
+            g.badge.toLowerCase().includes(query) ||
+            g.summary.toLowerCase().includes(query);
+          return matchesCat && matchesQuery;
+        });
+
+        const countEl = document.getElementById('guidesCount');
+        countEl.textContent = filtered.length === GUIDES.length
+          ? `${GUIDES.length} guides available`
+          : `${filtered.length} of ${GUIDES.length} shown`;
+
+        const gridEl = document.getElementById('guidesGrid');
+        if (filtered.length === 0) {
+          gridEl.innerHTML = `
+            <div class="rounded-xl bg-surface-container-low p-6 text-center flex flex-col items-center gap-2">
+              <span class="material-symbols-outlined text-3xl text-secondary">search_off</span>
+              <p class="text-sm font-bold text-on-surface">No matching guides</p>
+              <button type="button" id="resetGuideFiltersBtn" class="text-xs font-bold text-primary hover:underline">Reset filters</button>
+            </div>
+          `;
+          return;
+        }
+
+        gridEl.innerHTML = filtered.map((guide) => {
+          const saved = isSaved('guide', guide.id);
+          const completed = state.completedGuides.includes(guide.id);
+          return `
+            <article class="rounded-xl bg-surface-container-low overflow-hidden shadow-sm flex flex-col transition-shadow hover:shadow-md">
+              <div role="button" tabindex="0" data-open-guide="${guide.id}" class="h-44 w-full bg-cover bg-center relative cursor-pointer group" data-alt="${guide.alt}" style="background-image: url('${guide.image}');">
+                <div class="absolute inset-0 bg-gradient-to-t from-on-surface/70 via-on-surface/10 to-transparent flex items-end justify-between p-4">
+                  <span class="text-xs font-bold text-inverse-on-surface bg-on-surface/50 backdrop-blur-md px-3 py-1 rounded-full">${guide.badge}</span>
+                  ${completed ? '<span class="text-[11px] font-bold text-on-primary bg-primary px-2.5 py-1 rounded-full flex items-center gap-1"><span class="material-symbols-outlined text-[13px]">check</span>Read</span>' : ''}
+                </div>
+              </div>
+              <div class="p-5 flex flex-col gap-3">
+                <div class="flex items-start justify-between gap-2">
+                  <h4 class="text-base font-headline font-bold text-on-surface">${guide.title}</h4>
+                  <button type="button" data-save-guide="${guide.id}" aria-label="Bookmark guide" class="p-1.5 -mr-1.5 -mt-1 rounded-lg text-primary hover:bg-primary/10 transition-colors flex-shrink-0">
+                    <span class="material-symbols-outlined text-[20px] ${saved ? 'icon-filled' : ''}">bookmark</span>
+                  </button>
+                </div>
+                <p class="text-xs text-on-surface-variant leading-relaxed">${guide.summary}</p>
+                <div class="flex items-center justify-between pt-2 border-t border-outline-variant/20">
+                  <span class="text-xs text-secondary flex items-center gap-1">
+                    <span class="material-symbols-outlined text-sm">schedule</span> ${guide.readTime}
+                  </span>
+                  <button type="button" data-open-guide="${guide.id}" class="px-4 py-2 rounded-lg bg-primary text-on-primary text-xs font-bold shadow-sm hover:opacity-90 transition-opacity">
+                    Read Guide
+                  </button>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      function renderQuickTip() {
+        const tip = PRO_TIPS[state.quickTipIndex % PRO_TIPS.length];
+        document.getElementById('quickTipCounter').textContent = `Quick Pro Tip · ${(state.quickTipIndex % PRO_TIPS.length) + 1}/${PRO_TIPS.length}`;
+        document.getElementById('quickTipText').textContent = tip.text;
+        const saved = isSaved('quicktip', tip.id);
+        document.getElementById('saveQuickTipIcon').classList.toggle('icon-filled', saved);
+      }
+
+      function openModal(eyebrow, title, bodyHtml) {
+        document.getElementById('modalEyebrow').textContent = eyebrow;
+        document.getElementById('modalTitle').textContent = title;
+        document.getElementById('modalBody').innerHTML = bodyHtml;
+        document.getElementById('modalBackdrop').classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        document.getElementById('modalBackdrop').classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+
+      function openGuideModal(guideId) {
+        const guide = GUIDES.find((g) => g.id === guideId);
+        if (!guide) return;
+
+        const saved = isSaved('guide', guide.id);
+        const completed = state.completedGuides.includes(guide.id);
+
+        let toolHtml = '';
+        if (guide.toolType === 'soil-calculator') {
+          toolHtml = `
+            <div class="rounded-xl bg-surface-container p-4 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wide text-primary">Interactive Mix Calculator</span>
+                <span id="potVolumeLabel" class="text-xs font-bold text-on-surface bg-surface-container-low px-2.5 py-1 rounded-full">4.0 L batch</span>
+              </div>
+              <input id="potVolumeRange" type="range" min="1" max="12" step="0.5" value="4" class="w-full accent-[#4a7c59]">
+              <div id="mixBreakdown" class="grid grid-cols-2 gap-2 text-xs"></div>
+            </div>
+          `;
+        } else if (guide.toolType === 'watering-checker') {
+          toolHtml = `
+            <div class="rounded-xl bg-surface-container p-4 flex flex-col gap-3">
+              <span class="text-xs font-bold uppercase tracking-wide text-primary">Watering Readiness Check</span>
+              <div class="flex flex-col gap-2 text-xs">
+                <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" class="water-check accent-[#4a7c59] w-4 h-4"> Top 5cm (2 in) feels completely dry</label>
+                <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" class="water-check accent-[#4a7c59] w-4 h-4"> Pot feels noticeably light when lifted</label>
+                <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" class="water-check accent-[#4a7c59] w-4 h-4"> Drainage holes are unobstructed</label>
+              </div>
+              <div id="waterCheckResult" class="p-3 rounded-lg bg-surface-container-low text-xs font-semibold text-on-surface-variant">
+                Tick what you observe to get an instant recommendation.
+              </div>
+            </div>
+          `;
+        } else if (guide.toolType === 'pole-checker') {
+          toolHtml = `
+            <div class="rounded-xl bg-surface-container p-4 flex flex-col gap-3">
+              <span class="text-xs font-bold uppercase tracking-wide text-primary">Moss Moisture Quick Check</span>
+              <div class="grid grid-cols-3 gap-2">
+                <button type="button" data-pole-state="dry" class="pole-btn py-2 px-2 rounded-lg bg-surface-container-low text-xs font-bold text-on-surface hover:bg-primary/10">Dry &amp; Crispy</button>
+                <button type="button" data-pole-state="damp" class="pole-btn py-2 px-2 rounded-lg bg-surface-container-low text-xs font-bold text-on-surface hover:bg-primary/10">Cool &amp; Damp</button>
+                <button type="button" data-pole-state="soggy" class="pole-btn py-2 px-2 rounded-lg bg-surface-container-low text-xs font-bold text-on-surface hover:bg-primary/10">Soaking Wet</button>
+              </div>
+              <div id="poleResult" class="p-3 rounded-lg bg-surface-container-low text-xs text-on-surface-variant">
+                Select how your sphagnum moss feels to the touch.
+              </div>
+            </div>
+          `;
+        }
+
+        const bodyHtml = `
+          <div class="h-44 w-full rounded-xl bg-cover bg-center flex-shrink-0" style="background-image: url('${guide.image}');"></div>
+          <p class="text-sm text-on-surface-variant leading-relaxed">${guide.summary}</p>
+          <div class="flex flex-col gap-2">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-secondary">Step-by-Step Method</h4>
+            <ol class="flex flex-col gap-2">
+              ${guide.steps.map((step, i) => `
+                <li class="flex items-start gap-2.5 text-xs text-on-surface leading-relaxed bg-surface-container p-3 rounded-lg">
+                  <span class="w-5 h-5 rounded-full bg-primary text-on-primary font-bold flex items-center justify-center flex-shrink-0 text-[11px]">${i + 1}</span>
+                  <span>${step}</span>
+                </li>
+              `).join('')}
+            </ol>
+          </div>
+          ${toolHtml}
+          <div class="flex items-center gap-2 pt-2">
+            <button type="button" id="modalSaveGuideBtn" class="flex-1 py-2.5 px-4 rounded-xl bg-surface-container-high text-on-surface text-xs font-bold flex items-center justify-center gap-1.5">
+              <span class="material-symbols-outlined text-[16px] ${saved ? 'icon-filled text-primary' : ''}">bookmark</span>
+              <span>${saved ? 'Saved' : 'Save Guide'}</span>
+            </button>
+            <button type="button" id="modalCompleteGuideBtn" class="flex-1 py-2.5 px-4 rounded-xl bg-primary text-on-primary text-xs font-bold flex items-center justify-center gap-1.5">
+              <span class="material-symbols-outlined text-[16px]">${completed ? 'task_alt' : 'check'}</span>
+              <span>${completed ? 'Completed' : 'Mark as Read'}</span>
+            </button>
+          </div>
+        `;
+
+        openModal(`${guide.badge} · ${guide.readTime}`, guide.title, bodyHtml);
+
+        // Wire interactive mini-tools
+        const rangeEl = document.getElementById('potVolumeRange');
+        if (rangeEl) {
+          const updateMix = () => {
+            const total = parseFloat(rangeEl.value);
+            document.getElementById('potVolumeLabel').textContent = `${total.toFixed(1)} L batch`;
+            const parts = [
+              { name: 'Peat / Coco Coir (40%)', val: (total * 0.4).toFixed(2) },
+              { name: 'Pine / Orchid Bark (30%)', val: (total * 0.3).toFixed(2) },
+              { name: 'Coarse Perlite (20%)', val: (total * 0.2).toFixed(2) },
+              { name: 'Charcoal (10%)', val: (total * 0.1).toFixed(2) }
+            ];
+            document.getElementById('mixBreakdown').innerHTML = parts.map((p) => `
+              <div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col">
+                <span class="text-[11px] text-secondary">${p.name}</span>
+                <span class="text-sm font-bold text-on-surface">${p.val} L</span>
+              </div>
+            `).join('');
+          };
+          rangeEl.addEventListener('input', updateMix);
+          updateMix();
+        }
+
+        const waterChecks = document.querySelectorAll('.water-check');
+        if (waterChecks.length) {
+          const updateWaterCheck = () => {
+            const checked = Array.from(waterChecks).map((el) => el.checked);
+            const resultEl = document.getElementById('waterCheckResult');
+            if (checked[0] && checked[1] && checked[2]) {
+              resultEl.textContent = 'Ready to water deeply! Pour slowly until 15% drains through, then empty saucer.';
+              resultEl.className = 'p-3 rounded-lg bg-primary/15 text-xs font-bold text-on-primary-fixed';
+            } else if (!checked[2] && (checked[0] || checked[1])) {
+              resultEl.textContent = 'Check pot drainage first so excess water cannot pool at the roots.';
+              resultEl.className = 'p-3 rounded-lg bg-tertiary-fixed/60 text-xs font-bold text-on-tertiary-fixed';
+            } else {
+              resultEl.textContent = 'Hold off on watering — check again in 2–3 days before saturating.';
+              resultEl.className = 'p-3 rounded-lg bg-surface-container-low text-xs font-semibold text-on-surface-variant';
+            }
+          };
+          waterChecks.forEach((c) => c.addEventListener('change', updateWaterCheck));
+        }
+
+        const poleBtns = document.querySelectorAll('.pole-btn');
+        if (poleBtns.length) {
+          const advice = {
+            dry: 'Time to rehydrate: invert a small bottle with pinhole cap on top of the pole so water trickles slowly through the moss.',
+            damp: 'Ideal moisture! Aerial roots will happily anchor and branch inside the moss.',
+            soggy: 'Pause pole watering for 3–4 days and increase gentle airflow to avoid stem rot.'
+          };
+          poleBtns.forEach((btn) => {
+            btn.addEventListener('click', () => {
+              poleBtns.forEach((b) => b.classList.remove('bg-primary', 'text-on-primary'));
+              btn.classList.add('bg-primary', 'text-on-primary');
+              document.getElementById('poleResult').textContent = advice[btn.dataset.poleState];
+            });
+          });
+        }
+
+        const saveModalBtn = document.getElementById('modalSaveGuideBtn');
+        saveModalBtn.addEventListener('click', () => {
+          toggleSavedItem({
+            type: 'guide',
+            id: guide.id,
+            title: guide.title,
+            subtitle: guide.badge
+          });
+          const nowSaved = isSaved('guide', guide.id);
+          saveModalBtn.querySelector('span.material-symbols-outlined').classList.toggle('icon-filled', nowSaved);
+          saveModalBtn.querySelector('span:last-child').textContent = nowSaved ? 'Saved' : 'Save Guide';
+        });
+
+        const completeModalBtn = document.getElementById('modalCompleteGuideBtn');
+        completeModalBtn.addEventListener('click', () => {
+          const idx = state.completedGuides.indexOf(guide.id);
+          if (idx >= 0) {
+            state.completedGuides.splice(idx, 1);
+            showToast('Guide unmarked', 'radio_button_unchecked');
+          } else {
+            state.completedGuides.push(guide.id);
+            showToast('Guide marked as read!', 'task_alt');
+          }
+          saveState();
+          renderGuides();
+          const nowDone = state.completedGuides.includes(guide.id);
+          completeModalBtn.querySelector('span.material-symbols-outlined').textContent = nowDone ? 'task_alt' : 'check';
+          completeModalBtn.querySelector('span:last-child').textContent = nowDone ? 'Completed' : 'Mark as Read';
+        });
+      }
+
+      function openSavedModal() {
+        const items = state.savedItems;
+        const bodyHtml = items.length === 0
+          ? `<div class="py-8 text-center flex flex-col items-center gap-2">
+               <span class="material-symbols-outlined text-4xl text-secondary">bookmarks</span>
+               <p class="text-sm font-bold text-on-surface">No saved tips yet</p>
+               <p class="text-xs text-on-surface-variant">Tap any bookmark icon on seasonal advisories, guides, or pro tips to keep them here.</p>
+             </div>`
+          : `<div class="flex flex-col gap-2.5">
+               ${items.map((item) => `
+                 <div class="p-3.5 rounded-xl bg-surface-container flex items-center justify-between gap-3">
+                   <div class="min-w-0">
+                     <span class="text-[10px] font-bold uppercase tracking-wider text-primary">${item.subtitle}</span>
+                     <p class="text-sm font-bold text-on-surface truncate">${item.title}</p>
+                   </div>
+                   <div class="flex items-center gap-1 flex-shrink-0">
+                     ${item.type === 'guide' ? `<button type="button" data-open-saved-guide="${item.id}" class="px-2.5 py-1.5 rounded-lg bg-primary text-on-primary text-xs font-bold">Open</button>` : ''}
+                     <button type="button" data-remove-saved="${item.type}:${item.id}" aria-label="Remove saved item" class="p-1.5 rounded-lg text-secondary hover:text-error transition-colors">
+                       <span class="material-symbols-outlined text-[18px]">delete</span>
+                     </button>
+                   </div>
+                 </div>
+               `).join('')}
+             </div>`;
+
+        openModal('Your Collection', `Saved Tips & Guides (${items.length})`, bodyHtml);
+
+        document.querySelectorAll('[data-open-saved-guide]').forEach((btn) => {
+          btn.addEventListener('click', () => openGuideModal(btn.dataset.openSavedGuide));
+        });
+        document.querySelectorAll('[data-remove-saved]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const [type, id] = btn.dataset.removeSaved.split(':');
+            state.savedItems = state.savedItems.filter((x) => !(x.type === type && x.id === id));
+            saveState();
+            renderSavedCount();
+            renderSeason();
+            renderGuides();
+            renderQuickTip();
+            openSavedModal();
+          });
+        });
+      }
+
+      function openProfileModal() {
+        const lights = ['Bright Indirect', 'South Window', 'Medium / Filtered'];
+        const completedAlerts = ALERTS.filter((a) => (state.checkedAlerts[a.id] || []).length === a.checklist.length).length;
+
+        const bodyHtml = `
+          <div class="flex items-center gap-3 p-3.5 rounded-xl bg-surface-container">
+            <div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center flex-shrink-0">
+              <span class="material-symbols-outlined">potted_plant</span>
+            </div>
+            <div>
+              <p class="text-sm font-bold text-on-surface">Indoor Plant Caretaker</p>
+              <p class="text-xs text-on-surface-variant">${state.completedGuides.length}/${GUIDES.length} guides read · ${completedAlerts}/${ALERTS.length} alerts checked</p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-2">
+            <span class="text-xs font-bold uppercase tracking-wide text-secondary">Home Light Environment</span>
+            <div class="grid grid-cols-3 gap-2">
+              ${lights.map((l) => `
+                <button type="button" data-light-pref="${l}" class="py-2 px-2 rounded-lg text-xs font-bold transition-colors ${
+                  state.lightEnv === l ? 'bg-primary text-on-primary' : 'bg-surface-container text-on-surface-variant hover:bg-surface-container-high'
+                }">${l}</button>
+              `).join('')}
+            </div>
+          </div>
+          <button type="button" id="resetAllStateBtn" class="mt-2 py-2.5 px-4 rounded-xl bg-error-container text-on-error-container text-xs font-bold hover:opacity-90 transition-opacity">
+            Reset Saved Tips &amp; Checklists
+          </button>
+        `;
+
+        openModal('Preferences', 'Botanical Profile', bodyHtml);
+
+        document.querySelectorAll('[data-light-pref]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.lightEnv = btn.dataset.lightPref;
+            saveState();
+            showToast(`Light set to ${state.lightEnv}`);
+            openProfileModal();
+          });
+        });
+
+        document.getElementById('resetAllStateBtn').addEventListener('click', () => {
+          state = structuredClone(defaultState);
+          expandedAlertId = null;
+          saveState();
+          renderAll();
+          closeModal();
+          showToast('Preferences & progress reset', 'restart_alt');
+        });
+      }
+
+      function renderAll() {
+        renderSavedCount();
+        renderSeason();
+        renderAlerts();
+        renderGuides();
+        renderQuickTip();
+      }
+
+      // Event Delegation & Listeners
+      document.getElementById('seasonPills').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-season]');
+        if (!btn) return;
+        state.season = btn.dataset.season;
+        saveState();
+        renderSeason();
+      });
+
+      document.getElementById('cycleSeasonBtn').addEventListener('click', () => {
+        const order = Object.keys(SEASONS);
+        const next = order[(order.indexOf(state.season) + 1) % order.length];
+        state.season = next;
+        saveState();
+        renderSeason();
+        showToast(`Switched to ${SEASONS[next].label} advisory`, SEASONS[next].icon);
+      });
+
+      document.getElementById('saveSeasonTipBtn').addEventListener('click', () => {
+        const season = SEASONS[state.season] || SEASONS.autumn;
+        toggleSavedItem({
+          type: 'season',
+          id: season.id,
+          title: season.title,
+          subtitle: `${season.label} Advisory`
+        });
+      });
+
+      document.getElementById('alertsList').addEventListener('click', (e) => {
+        if (e.target.matches('[data-alert-check]') || e.target.closest('label')) return;
+        const btn = e.target.closest('[data-toggle-alert]');
+        if (!btn) return;
+        const id = btn.dataset.toggleAlert;
+        expandedAlertId = expandedAlertId === id ? null : id;
+        renderAlerts();
+      });
+
+      document.getElementById('alertsList').addEventListener('change', (e) => {
+        const checkbox = e.target.closest('[data-alert-check]');
+        if (!checkbox) return;
+        const id = checkbox.dataset.alertCheck;
+        const idx = Number(checkbox.dataset.stepIdx);
+        const list = new Set(state.checkedAlerts[id] || []);
+        if (checkbox.checked) list.add(idx);
+        else list.delete(idx);
+        state.checkedAlerts[id] = Array.from(list);
+        saveState();
+        renderAlerts();
+      });
+
+      document.getElementById('guideFilterPills').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-filter-cat]');
+        if (!btn) return;
+        state.activeCategory = btn.dataset.filterCat;
+        saveState();
+        renderGuides();
+      });
+
+      document.getElementById('guideSearchInput').addEventListener('input', renderGuides);
+
+      document.getElementById('guidesGrid').addEventListener('click', (e) => {
+        if (e.target.id === 'resetGuideFiltersBtn') {
+          state.activeCategory = 'All';
+          document.getElementById('guideSearchInput').value = '';
+          saveState();
+          renderGuides();
+          return;
+        }
+        const saveBtn = e.target.closest('[data-save-guide]');
+        if (saveBtn) {
+          const guide = GUIDES.find((g) => g.id === saveBtn.dataset.saveGuide);
+          if (guide) {
+            toggleSavedItem({
+              type: 'guide',
+              id: guide.id,
+              title: guide.title,
+              subtitle: guide.badge
+            });
+          }
+          return;
+        }
+        const openBtn = e.target.closest('[data-open-guide]');
+        if (openBtn) {
+          openGuideModal(openBtn.dataset.openGuide);
+        }
+      });
+
+      document.getElementById('guidesGrid').addEventListener('keydown', (e) => {
+        if (e.key !== 'Enter' && e.key !== ' ') return;
+        const openBtn = e.target.closest('[data-open-guide]');
+        if (openBtn) {
+          e.preventDefault();
+          openGuideModal(openBtn.dataset.openGuide);
+        }
+      });
+
+      document.getElementById('nextQuickTipBtn').addEventListener('click', () => {
+        state.quickTipIndex = (state.quickTipIndex + 1) % PRO_TIPS.length;
+        saveState();
+        renderQuickTip();
+      });
+
+      document.getElementById('saveQuickTipBtn').addEventListener('click', () => {
+        const tip = PRO_TIPS[state.quickTipIndex % PRO_TIPS.length];
+        toggleSavedItem({
+          type: 'quicktip',
+          id: tip.id,
+          title: tip.text,
+          subtitle: 'Quick Pro Tip'
+        });
+      });
+
+      document.getElementById('savedDrawerBtn').addEventListener('click', openSavedModal);
+      document.getElementById('profileBtn').addEventListener('click', openProfileModal);
+      document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+      document.getElementById('modalBackdrop').addEventListener('click', (e) => {
+        if (e.target.id === 'modalBackdrop') closeModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeModal();
+      });
+
+      document.querySelectorAll('.bottom-nav-tab').forEach((tab) => {
+        tab.addEventListener('click', (e) => {
+          e.preventDefault();
+          const path = tab.dataset.path;
+          if (path === 'consigli') {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            return;
+          }
+          showToast(`${tab.dataset.label} lives in its own screen folder (${path})`, 'info');
+        });
+      });
+
+      renderAll();
+    })();
+  </script>
+</body>
+</html>

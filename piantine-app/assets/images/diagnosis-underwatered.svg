@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" fill="#efe9dd"/>
+  <path d="M120 212 L120 180" stroke="#4a6c52" stroke-width="6" stroke-linecap="round"/>
+  <path d="M120 36 C168 50 196 92 192 142 C188 180 156 198 120 198 C84 198 52 180 48 142 C44 92 72 50 120 36 Z" fill="#5c8a65"/>
+  <!-- Dry yellow/brown tip stress -->
+  <path d="M120 36 C138 42 152 54 158 68 C142 74 132 66 120 64 C108 66 98 74 82 68 C88 54 102 42 120 36 Z" fill="#c9a55d"/>
+  <path d="M120 36 C128 40 136 46 140 53 C128 56 112 56 100 53 C104 46 112 40 120 36 Z" fill="#8b5d33"/>
+  <path d="M120 42 L120 192" stroke="#cde0cf" stroke-width="2.2" opacity="0.65"/>
+  <path d="M120 96 Q152 92 178 106" stroke="#cde0cf" stroke-width="1.6" opacity="0.5"/>
+  <path d="M120 138 Q154 136 180 154" stroke="#cde0cf" stroke-width="1.6" opacity="0.5"/>
+  <path d="M120 96 Q88 92 62 106" stroke="#cde0cf" stroke-width="1.6" opacity="0.5"/>
+  <path d="M120 138 Q86 136 60 154" stroke="#cde0cf" stroke-width="1.6" opacity="0.5"/>
+</svg>

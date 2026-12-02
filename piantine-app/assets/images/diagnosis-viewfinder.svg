@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="vfbg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c9cfbf"/>
+      <stop offset="50%" stop-color="#aeb8a4"/>
+      <stop offset="100%" stop-color="#87937d"/>
+    </linearGradient>
+    <linearGradient id="vfleaf" x1="170" y1="55" x2="430" y2="395" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60956f"/>
+      <stop offset="55%" stop-color="#427250"/>
+      <stop offset="100%" stop-color="#284c33"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#vfbg)"/>
+  <circle cx="140" cy="95" r="90" fill="#faf6f0" opacity="0.22"/>
+  <circle cx="485" cy="360" r="110" fill="#3a5c44" opacity="0.2"/>
+  <!-- Centered botanical leaf macro -->
+  <path d="M300 415 L300 355" stroke="#2d5439" stroke-width="10" stroke-linecap="round"/>
+  <path d="M300 62 C378 88 434 156 426 244 C418 320 364 366 300 374 C236 366 182 320 174 244 C166 156 222 88 300 62 Z" fill="url(#vfleaf)"/>
+  <path d="M300 68 Q302 220 300 370" stroke="#a6cfaf" stroke-width="3.5" stroke-linecap="round" opacity="0.72"/>
+  <path d="M300 132 Q348 122 390 136" stroke="#a6cfaf" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M300 194 Q358 186 410 206" stroke="#a6cfaf" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M300 258 Q356 254 404 278" stroke="#a6cfaf" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M300 314 Q340 314 374 334" stroke="#a6cfaf" stroke-width="1.8" stroke-linecap="round" opacity="0.45"/>
+  <path d="M300 132 Q252 122 210 136" stroke="#a6cfaf" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M300 194 Q242 186 190 206" stroke="#a6cfaf" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M300 258 Q244 254 196 278" stroke="#a6cfaf" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M300 314 Q260 314 226 334" stroke="#a6cfaf" stroke-width="1.8" stroke-linecap="round" opacity="0.45"/>
+</svg>

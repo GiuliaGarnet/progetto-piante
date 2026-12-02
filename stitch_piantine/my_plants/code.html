@@ -1,0 +1,277 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><style>@layer base{html,body{width:100vw;margin:0;padding:0;font-family:'Nunito Sans',sans-serif;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;600;700&amp;family=Nunito+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {"colors": {"on-secondary-fixed": "#1e1a13", "inverse-on-surface": "#f5f0e8", "primary-fixed-dim": "#8ecf9e", "surface-variant": "#e4e0d8", "on-primary-container": "#d8f0de", "on-secondary": "#ffffff", "surface-container-low": "#f5f1ea", "on-tertiary": "#ffffff", "primary-fixed": "#c8e8d0", "outline-variant": "#c4c8bc", "secondary-fixed-dim": "#d4ccbf", "secondary-fixed": "#f0e8db", "on-secondary-fixed-variant": "#4a4538", "outline": "#74796e", "tertiary-fixed": "#f8e0a8", "surface-container-lowest": "#ffffff", "on-primary-fixed": "#002110", "on-surface-variant": "#4a4e4a", "tertiary-fixed-dim": "#dcc48e", "on-error": "#ffffff", "tertiary-container": "#c4a66a", "on-surface": "#2e3230", "surface": "#faf6f0", "on-secondary-container": "#5e5548", "inverse-surface": "#2e3230", "surface-tint": "#4a7c59", "background": "#faf6f0", "secondary": "#6b6358", "primary-container": "#78a886", "error": "#b83230", "surface-container": "#f0ece4", "surface-container-highest": "#e4e0d8", "inverse-primary": "#8ecf9e", "on-primary": "#ffffff", "on-tertiary-fixed-variant": "#554020", "on-error-container": "#690005", "on-background": "#2e3230", "tertiary": "#705c30", "on-tertiary-container": "#554020", "on-tertiary-fixed": "#221a05", "surface-bright": "#faf6f0", "surface-container-high": "#eae6de", "primary": "#4a7c59", "error-container": "#ffdad8", "surface-dim": "#dbd7cf", "on-primary-fixed-variant": "#2a6038", "secondary-container": "#f0e8db"}, "borderRadius": {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"}, "fontFamily": {"headline": ["Literata"], "display": ["Literata"], "body": ["Nunito Sans"], "label": ["Nunito Sans"]}}}};</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface font-body text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe"><div class="h-16 px-6 flex items-center justify-between"><span class="text-xl font-headline font-bold text-on-surface">Home</span><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex flex-col relative w-full px-6 pt-16 pb-24 bg-surface flex-grow"><div class="absolute inset-0 pointer-events-none overflow-hidden z-0 select-none"><svg class="absolute -top-6 -right-12 w-64 h-64 text-primary opacity-[0.28] transform rotate-12" viewBox="0 0 200 200" fill="currentColor"><path d="M100 10 C120 40 180 60 170 120 C162 165 125 190 95 195 C65 190 30 160 25 115 C20 60 75 35 100 10 Z" fill="currentColor" opacity="0.15"></path><path d="M100 20 C100 80 98 140 96 190" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.55"></path><path d="M98 55 C120 45 145 50 160 62 C152 75 130 75 100 75" fill="currentColor" opacity="0.4"></path><path d="M98 90 C128 85 155 95 168 112 C155 120 130 115 97 108" fill="currentColor" opacity="0.4"></path><path d="M96 128 C120 125 145 138 152 155 C140 160 120 152 95 142" fill="currentColor" opacity="0.35"></path><path d="M98 65 C78 52 55 58 42 70 C50 82 72 80 99 78" fill="currentColor" opacity="0.4"></path><path d="M97 100 C70 92 45 105 34 120 C48 128 72 120 96 112" fill="currentColor" opacity="0.4"></path><path d="M96 138 C75 135 52 148 45 162 C58 168 80 158 95 148" fill="currentColor" opacity="0.35"></path></svg><svg class="absolute top-1/3 -left-16 w-56 h-56 text-primary opacity-[0.22] transform -rotate-45" viewBox="0 0 200 200" fill="currentColor"><path d="M95 15 C115 45 175 65 165 125 C158 168 120 190 92 195 C60 190 28 160 22 115 C18 60 72 38 95 15 Z" fill="currentColor" opacity="0.15"></path><path d="M95 25 C95 85 93 145 92 192" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.5"></path><path d="M95 60 C115 50 140 55 155 68 C145 80 125 80 96 78" fill="currentColor" opacity="0.35"></path><path d="M94 95 C122 90 148 100 160 118 C148 125 125 120 94 112" fill="currentColor" opacity="0.35"></path><path d="M94 70 C75 58 52 65 40 78 C48 90 70 88 95 84" fill="currentColor" opacity="0.35"></path><path d="M93 105 C68 98 42 110 32 128 C45 135 70 128 92 118" fill="currentColor" opacity="0.35"></path></svg><svg class="absolute top-2/3 -right-14 w-60 h-60 text-primary opacity-[0.25] transform rotate-[30deg]" viewBox="0 0 200 200" fill="currentColor"><path d="M100 15 C125 45 180 70 168 128 C160 170 120 192 95 195 C62 190 30 162 25 118 C20 62 75 40 100 15 Z" fill="currentColor" opacity="0.15"></path><path d="M100 25 C100 85 97 145 95 192" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.5"></path><path d="M99 60 C122 50 148 55 162 68 C152 80 130 80 100 78" fill="currentColor" opacity="0.35"></path><path d="M98 95 C126 90 152 100 165 118 C152 125 128 120 97 112" fill="currentColor" opacity="0.35"></path><path d="M98 68 C76 56 52 64 40 76 C48 88 70 86 96 82" fill="currentColor" opacity="0.35"></path><path d="M96 102 C70 95 44 108 34 125 C46 132 70 125 94 115" fill="currentColor" opacity="0.35"></path></svg><svg class="absolute -bottom-8 -left-10 w-52 h-52 text-primary opacity-[0.22] transform -rotate-12" viewBox="0 0 200 200" fill="currentColor"><path d="M95 15 C118 45 172 68 162 125 C155 168 118 190 92 195 C60 190 30 160 24 115 C18 60 72 38 95 15 Z" fill="currentColor" opacity="0.15"></path><path d="M95 25 C95 85 93 145 92 192" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.5"></path><path d="M94 62 C116 52 140 56 154 70 C144 82 124 80 95 79" fill="currentColor" opacity="0.35"></path><path d="M94 98 C120 92 146 102 158 120 C146 128 124 122 94 114" fill="currentColor" opacity="0.35"></path><path d="M94 72 C74 60 52 66 40 80 C48 92 70 88 95 84" fill="currentColor" opacity="0.35"></path></svg></div><div class="flex flex-col w-full pb-8 relative">
+<!-- Welcoming Header & Quick Actions -->
+<div class="flex flex-col gap-4 mb-6">
+<div class="flex items-center justify-between">
+<div>
+<h1 class="font-headline text-3xl font-bold text-on-surface">My Plants</h1>
+<p class="text-sm text-on-surface-variant font-body mt-1">Your personal jungle flourishes with love.</p>
+</div>
+<div class="w-12 h-12 rounded-full bg-primary-container/30 flex items-center justify-center text-primary">
+<svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"></path><path d="M12 8C12 4 8 3 5 4C4 7 6 11 12 11"></path><path d="M12 8C12 4 16 3 19 4C20 7 18 11 12 11"></path></svg>
+</div>
+</div>
+<!-- Quick Action Buttons -->
+<div class="grid grid-cols-3 gap-3 mt-2">
+<button class="flex items-center justify-center gap-2 py-3 px-4 bg-primary text-on-primary rounded-xl font-body font-semibold text-sm shadow-sm hover:opacity-95 transition-all active:scale-95" onclick="openModal('add')"><span class="material-symbols-outlined text-[18px]">add</span><span>Add Plant</span></button>
+<button class="flex items-center justify-center gap-2 py-3 px-4 bg-surface-container-high text-on-surface rounded-xl font-body font-semibold text-sm shadow-sm hover:bg-surface-container-highest transition-all active:scale-95" onclick="toggleSelectMode()">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+<span>Edit</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-3 px-4 bg-error-container text-on-error-container rounded-xl font-body font-semibold text-sm shadow-sm hover:opacity-90 transition-all active:scale-95" onclick="toggleDeleteMode()">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+<span>Remove</span>
+</button>
+</div>
+</div>
+<!-- Plant Collection Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Plant Card 1: Monstera Thai Constellation -->
+<div class="bg-surface-container-low rounded-2xl p-5 shadow-[0_4px_20px_rgba(46,50,48,0.06)] flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-full pointer-events-none"></div>
+<div class="flex gap-4 items-start">
+<div class="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="A lush Monstera Thai Constellation with stunning creamy white variegation on broad green leaves, photographed in soft warm natural light inside a cozy terracotta pot against a neutral beige background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdJ1ghv7-hidB6Y0sm2g6dZj0iq4BXu6-PdWkA7BMlc44VAl5WdO_iD7fXlgGB7BdWVHTUl6hZGnyzWNiZcnhY_IixIJnInkjr14Jaqa5tUq0nU4IAP1cLKgJbNxolm4IiCpLxKgSQfsiVmM5ifqe6HqSmN-onZrOlR2pJ9-e9HlZQLO3P6yXgYSFYhkxrD8MjzEH2axN4q9PiFsHxXkhw9wXIXedVqPVNW_21srs">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-tertiary bg-tertiary-fixed/30 px-2 py-0.5 rounded-full">Living Room</span>
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: &quot;FILL&quot; 1;">favorite</span>
+</div>
+<h3 class="font-headline font-bold text-lg text-on-surface truncate mt-1">Monstera Thai</h3>
+<p class="text-xs text-on-surface-variant truncate">Constellation • Water in 3 days</p>
+</div>
+</div>
+<!-- Health & Moisture Status -->
+<div class="mt-5 pt-4 border-t border-outline-variant/15 flex flex-col gap-3">
+<!-- Health status -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">health_and_safety</span>
+<span class="text-xs font-semibold text-on-surface">Health status</span>
+</div>
+<div class="flex items-center gap-1.5 bg-primary-fixed/40 px-2.5 py-1 rounded-full">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="text-xs font-bold text-on-primary-fixed">Excellent (98%)</span>
+</div>
+</div>
+<!-- Moisture level -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">humidity_percentage</span> Soil moisture
+            </span>
+<span class="font-bold text-on-surface">65%</span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-500" style="width: 65%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Plant Card 2: Filodendro -->
+<div class="bg-surface-container-low rounded-2xl p-5 shadow-[0_4px_20px_rgba(46,50,48,0.06)] flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-full pointer-events-none"></div>
+<div class="flex gap-4 items-start">
+<div class="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="A healthy green Philodendron climbing plant with heart-shaped glossy leaves cascading gracefully from a woven basket planter in a sunlit warm room." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFuXfynx68lvKUW7yxYvVZo6GAj10nR20QLESzLn464hwLjNiBtUFGNM2l--kLVMts_2LqHbtBLx-AxC5_7XlnBuam65yWqJIuT5aPgh9OhjwOxQ59KOa8rUS60KOOERoCM0WSQk0oDldscxPLxuGB8oW8hUpB2WxpYaH9FMNpWxVzbAj3tSGQIs3GevyLO-XBM_qg04dv5W7CJ9FKzlj9UcQz27uSlqrw2ywAfCI">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-tertiary bg-tertiary-fixed/30 px-2 py-0.5 rounded-full">Office</span>
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: &quot;FILL&quot; 1;">favorite</span>
+</div>
+<h3 class="font-headline font-bold text-lg text-on-surface truncate mt-1">Philodendron</h3>
+<p class="text-xs text-on-surface-variant truncate">Scandens • Needs water today</p>
+</div>
+</div>
+<!-- Health & Moisture Status -->
+<div class="mt-5 pt-4 border-t border-outline-variant/15 flex flex-col gap-3">
+<!-- Health status -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">health_and_safety</span>
+<span class="text-xs font-semibold text-on-surface">Health status</span>
+</div>
+<div class="flex items-center gap-1.5 bg-primary-fixed/40 px-2.5 py-1 rounded-full">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="text-xs font-bold text-on-primary-fixed">Great (92%)</span>
+</div>
+</div>
+<!-- Moisture level -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">humidity_percentage</span> Soil moisture
+            </span>
+<span class="font-bold text-error">28% (Low)</span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="bg-error h-full rounded-full transition-all duration-500" style="width: 28%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Plant Card 3: Sanseveria -->
+<div class="bg-surface-container-low rounded-2xl p-5 shadow-[0_4px_20px_rgba(46,50,48,0.06)] flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-full pointer-events-none"></div>
+<div class="flex gap-4 items-start">
+<div class="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="A sturdy upright Sanseveria plant with sword-shaped green leaves featuring striking yellow margins, placed in a ceramic pot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjU4jZUYmcnWmGBUiWCs8A1MKagAEzVjWY1Mv6N6GvolDXsWr-EiTaFsxNwV5nf6-KYhV4y7icq4Hd497VAa2MI3HobLvnTdmtJx3MW6kISR8SYGXt6bc2oPnqMpclXFRuAgCqDBxmmXsuLJlbBaBLVTiJjf9KwYL8RXNYaL47Ib4fc0918jtk2QoD358JdfG0qJv15KESjB7O7aZv5Dud_FLNjNf-fo3NMLt2Opk">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-tertiary bg-tertiary-fixed/30 px-2 py-0.5 rounded-full">Bedroom</span>
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: &quot;FILL&quot; 1;">favorite</span>
+</div>
+<h3 class="font-headline font-bold text-lg text-on-surface truncate mt-1">Sansevieria</h3>
+<p class="text-xs text-on-surface-variant truncate">Trifasciata • Water in 12 days</p>
+</div>
+</div>
+<!-- Health & Moisture Status -->
+<div class="mt-5 pt-4 border-t border-outline-variant/15 flex flex-col gap-3">
+<!-- Health status -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">health_and_safety</span>
+<span class="text-xs font-semibold text-on-surface">Health status</span>
+</div>
+<div class="flex items-center gap-1.5 bg-primary-fixed/40 px-2.5 py-1 rounded-full">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="text-xs font-bold text-on-primary-fixed">Perfect (100%)</span>
+</div>
+</div>
+<!-- Moisture level -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">humidity_percentage</span> Soil moisture
+            </span>
+<span class="font-bold text-on-surface">40%</span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-500" style="width: 40%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Plant Card 4: Felce Crocodile -->
+<div class="bg-surface-container-low rounded-2xl p-5 shadow-[0_4px_20px_rgba(46,50,48,0.06)] flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-full pointer-events-none"></div>
+<div class="flex gap-4 items-start">
+<div class="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="An exotic Crocodile Fern with unique textured crinkled leaves resembling crocodile skin, thriving in a humid indoor greenhouse setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4kBt6Ewzh1fYYopqZDGxdet0wN4N04SoyqHP1l6obH87srXqBRV28H0If9ES6igdnoW85BXBcOIJmoUJiZ77AFxg1k1f8LFAb7kolOgClpp47ab17LO2bylsDspp12rn5HMccRhKqjg035-YgXLtqj6YPcxmfNn8zDB4VPtx7Ha0ZZH_6Od5CiQKz-vVl75takHzxQ-Iu4Ul2YUf6biSGGv4UMfF8GGVt56KbIoY">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-tertiary bg-tertiary-fixed/30 px-2 py-0.5 rounded-full">Bathroom</span>
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: &quot;FILL&quot; 1;">favorite</span>
+</div>
+<h3 class="font-headline font-bold text-lg text-on-surface truncate mt-1">Crocodile Fern</h3>
+<p class="text-xs text-on-surface-variant truncate">Microsorum • Loves high humidity</p>
+</div>
+</div>
+<!-- Health & Moisture Status -->
+<div class="mt-5 pt-4 border-t border-outline-variant/15 flex flex-col gap-3">
+<!-- Health status -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">health_and_safety</span>
+<span class="text-xs font-semibold text-on-surface">Health status</span>
+</div>
+<div class="flex items-center gap-1.5 bg-primary-fixed/40 px-2.5 py-1 rounded-full">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="text-xs font-bold text-on-primary-fixed">Good (88%)</span>
+</div>
+</div>
+<!-- Moisture level -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">humidity_percentage</span> Soil moisture
+            </span>
+<span class="font-bold text-on-surface">82%</span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-500" style="width: 82%;"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container/60 hover:bg-surface-container rounded-2xl p-5 border-2 border-dashed border-outline-variant/50 hover:border-primary/60 transition-all flex flex-col justify-between items-center text-center cursor-pointer min-h-[220px] active:scale-95 group" onclick="openModal('add')" role="button" tabindex="0"><div class="flex flex-col items-center justify-center flex-grow py-4"><div class="w-16 h-16 rounded-full bg-primary-container/30 text-primary flex items-center justify-center mb-3 group-hover:scale-110 transition-transform"><svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"></path><path d="M12 8C12 4 8 3 5 4C4 7 6 11 12 11"></path><path d="M12 8C12 4 16 3 19 4C20 7 18 11 12 11"></path></svg></div><h3 class="font-headline font-bold text-lg text-on-surface">Add a new plant</h3><p class="text-xs text-on-surface-variant font-body max-w-xs mt-1.5 leading-relaxed">Track watering, health diagnosis, and growth tips for your green companion.</p></div><div class="w-full pt-3 border-t border-outline-variant/15 flex items-center justify-center"><span class="text-xs font-semibold text-primary flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">add_circle</span> Add Plant</span></div></div></div>
+<!-- Decorative Botanical Banner -->
+<div class="mt-6 bg-surface-container rounded-2xl p-5 flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary flex-shrink-0">
+<svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"></path><path d="M12 8C12 4 8 3 5 4C4 7 6 11 12 11"></path><path d="M12 8C12 4 16 3 19 4C20 7 18 11 12 11"></path></svg>
+</div>
+<div class="flex-1 min-w-0">
+<h4 class="font-headline font-bold text-sm text-on-surface">Tip of the Day</h4>
+<p class="text-xs text-on-surface-variant mt-0.5">Ferns love morning misting to keep their fronds lush and vibrant green.</p>
+</div>
+</div>
+<!-- Interactive toast / feedback simulation script -->
+<script>
+    function openModal(action) {
+      const toast = document.createElement('div');
+      toast.className = 'fixed bottom-24 left-1/2 -translate-x-1/2 bg-on-surface text-surface px-4 py-2.5 rounded-full text-xs font-body shadow-lg z-50 transition-all opacity-0 scale-95';
+      toast.innerText = action === 'add' ? 'Adding new plant...' : 'Select a plant';
+      document.body.appendChild(toast);
+      
+      requestAnimationFrame(() => {
+        toast.classList.remove('opacity-0', 'scale-95');
+      });
+      
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'scale-95');
+        setTimeout(() => toast.remove(), 300);
+      }, 2000);
+    }
+
+    function toggleSelectMode() {
+      const toast = document.createElement('div');
+      toast.className = 'fixed bottom-24 left-1/2 -translate-x-1/2 bg-on-surface text-surface px-4 py-2.5 rounded-full text-xs font-body shadow-lg z-50 transition-all opacity-0 scale-95';
+      toast.innerText = 'Edit mode active: tap a card';
+      document.body.appendChild(toast);
+      
+      requestAnimationFrame(() => {
+        toast.classList.remove('opacity-0', 'scale-95');
+      });
+      
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'scale-95');
+        setTimeout(() => toast.remove(), 300);
+      }, 2000);
+    }
+
+    function toggleDeleteMode() {
+      const toast = document.createElement('div');
+      toast.className = 'fixed bottom-24 left-1/2 -translate-x-1/2 bg-error text-on-error px-4 py-2.5 rounded-full text-xs font-body shadow-lg z-50 transition-all opacity-0 scale-95';
+      toast.innerText = 'Tap a plant to remove';
+      document.body.appendChild(toast);
+      
+      requestAnimationFrame(() => {
+        toast.classList.remove('opacity-0', 'scale-95');
+      });
+      
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'scale-95');
+        setTimeout(() => toast.remove(), 300);
+      }, 2000);
+    }
+  </script>
+</div></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-20 px-4"><a aria-current="page" class="flex flex-col items-center justify-center gap-1 w-16 h-16 transition-all text-primary font-bold" data-path="home" href="#"><span class="material-symbols-outlined">home</span><span class="text-xs">Home</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all" data-path="statistiche" href="#"><span class="material-symbols-outlined">bar_chart</span><span class="text-xs">Stats</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all" data-path="diagnosi-foto" href="#"><span class="material-symbols-outlined">photo_camera</span><span class="text-xs">Diagnosis</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all" data-path="consigli" href="#"><svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"></path><path d="M12 8C12 4 8 3 5 4C4 7 6 11 12 11"></path><path d="M12 8C12 4 16 3 19 4C20 7 18 11 12 11"></path></svg><span class="text-xs">Tips</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all" data-path="lore" href="#"><svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg><span class="text-xs">Lore</span></a></div></nav>
+
+
+
+
+
+</body></html>

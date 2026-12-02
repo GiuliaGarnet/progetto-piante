@@ -1,0 +1,109 @@
+html, body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Nunito Sans', sans-serif;
+}
+
+body {
+  overscroll-behavior: none;
+  min-height: max(884px, 100dvh);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
+
+.icon-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Bottom Navigation micro-interactions */
+.nav-tab-item {
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  touch-action: manipulation;
+  cursor: pointer;
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.2s ease;
+}
+
+.nav-tab-item:active {
+  transform: scale(0.88);
+}
+
+.nav-tab-item .nav-icon {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.nav-tab-item:active .nav-icon {
+  transform: scale(1.18) translateY(-2px) rotate(-4deg);
+}
+
+/* Modal & View Animations */
+@keyframes modalSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-animate {
+  animation: modalSlideUp 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes viewFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.view-enter {
+  animation: viewFadeIn 0.2s ease-out forwards;
+}
+
+/* Esoteric Lore specific typography & surfaces */
+.serif-title {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.mystic-font {
+  font-family: 'Cinzel', serif;
+}
+
+.card-glass {
+  background: rgba(248, 246, 240, 0.9);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(74, 124, 89, 0.14);
+}
+
+body.theme-lore {
+  background-color: #E8E6E1 !important;
+  color: #2D3A30;
+}
+
+body.theme-lore #bottomNav {
+  background-color: rgba(232, 230, 225, 0.92);
+  border-top-color: #D0CBC0;
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7f2e9"/>
+      <stop offset="100%" stop-color="#e9e1d2"/>
+    </linearGradient>
+    <linearGradient id="pot" x1="140" y1="280" x2="260" y2="375" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d7ccb9"/>
+      <stop offset="100%" stop-color="#b9aa92"/>
+    </linearGradient>
+    <linearGradient id="fleaf" x1="120" y1="50" x2="280" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5a8f69"/>
+      <stop offset="100%" stop-color="#2e563a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#wall)"/>
+  <ellipse cx="200" cy="374" rx="78" ry="12" fill="#cfc5b3" opacity="0.55"/>
+  <!-- Pot -->
+  <path d="M148 286 L252 286 L238 370 Q200 378 162 370 Z" fill="url(#pot)"/>
+  <rect x="142" y="276" width="116" height="16" rx="8" fill="#dfd5c4"/>
+  <!-- Trunk -->
+  <path d="M200 282 Q198 200 202 125" stroke="#6b5642" stroke-width="8" stroke-linecap="round"/>
+  <!-- Violin-shaped Ficus Lyrata leaves -->
+  <path d="M200 185 C155 182 126 155 130 120 C134 95 148 92 146 72 C144 50 165 36 196 42 C226 48 238 72 228 96 C220 114 234 128 228 152 C222 174 212 185 200 185 Z" fill="url(#fleaf)"/>
+  <path d="M196 45 Q194 115 200 182" stroke="#8ec29b" stroke-width="2" opacity="0.6"/>
+  <path d="M202 225 C160 220 114 238 102 206 C92 178 108 168 106 150 C104 130 125 118 152 128 C178 138 188 160 182 182 C178 196 194 206 202 225 Z" fill="#467954"/>
+  <path d="M202 215 C244 218 288 202 296 168 C302 142 286 134 290 114 C294 94 274 82 246 92 C220 102 212 126 220 148 C226 164 210 190 202 215 Z" fill="#3a6847"/>
+  <path d="M200 248 C170 250 144 242 140 224 C138 212 152 204 172 212 C192 220 200 236 200 248 Z" fill="#5b8e69"/>
+  <path d="M202 246 C234 252 260 244 264 224 C266 210 250 204 230 212 C210 220 204 234 202 246 Z" fill="#4f825e"/>
+</svg>

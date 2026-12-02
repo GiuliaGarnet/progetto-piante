@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Verdant — Botanical Companion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Literata:wght@400;600;700&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-secondary-fixed": "#1e1a13",
+            "inverse-on-surface": "#f5f0e8",
+            "primary-fixed-dim": "#8ecf9e",
+            "surface-variant": "#e4e0d8",
+            "on-primary-container": "#d8f0de",
+            "on-secondary": "#ffffff",
+            "surface-container-low": "#f5f1ea",
+            "on-tertiary": "#ffffff",
+            "primary-fixed": "#c8e8d0",
+            "outline-variant": "#c4c8bc",
+            "secondary-fixed-dim": "#d4ccbf",
+            "secondary-fixed": "#f0e8db",
+            "on-secondary-fixed-variant": "#4a4538",
+            "outline": "#74796e",
+            "tertiary-fixed": "#f8e0a8",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-fixed": "#002110",
+            "on-surface-variant": "#4a4e4a",
+            "tertiary-fixed-dim": "#dcc48e",
+            "on-error": "#ffffff",
+            "tertiary-container": "#c4a66a",
+            "on-surface": "#2e3230",
+            "surface": "#faf6f0",
+            "on-secondary-container": "#5e5548",
+            "inverse-surface": "#2e3230",
+            "surface-tint": "#4a7c59",
+            "background": "#faf6f0",
+            "secondary": "#6b6358",
+            "primary-container": "#78a886",
+            "error": "#b83230",
+            "surface-container": "#f0ece4",
+            "surface-container-highest": "#e4e0d8",
+            "inverse-primary": "#8ecf9e",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed-variant": "#554020",
+            "on-error-container": "#690005",
+            "on-background": "#2e3230",
+            "tertiary": "#705c30",
+            "on-tertiary-container": "#554020",
+            "on-tertiary-fixed": "#221a05",
+            "surface-bright": "#faf6f0",
+            "surface-container-high": "#eae6de",
+            "primary": "#4a7c59",
+            "error-container": "#ffdad8",
+            "surface-dim": "#dbd7cf",
+            "on-primary-fixed-variant": "#2a6038",
+            "secondary-container": "#f0e8db"
+          },
+          borderRadius: {
+            DEFAULT: "0.5rem",
+            lg: "1rem",
+            xl: "1.5rem",
+            full: "9999px"
+          },
+          fontFamily: {
+            headline: ["Literata", "serif"],
+            display: ["Literata", "serif"],
+            body: ["Nunito Sans", "sans-serif"],
+            label: ["Nunito Sans", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-surface font-body text-on-surface flex flex-col min-h-screen transition-colors duration-300">
+
+  <!-- Background Decorative Botanical Watermarks -->
+  <div id="bgWatermarks" aria-hidden="true" class="fixed inset-0 pointer-events-none overflow-hidden select-none z-0">
+    <svg class="absolute -top-8 -right-14 w-64 h-64 md:w-80 md:h-80 text-primary opacity-[0.18] transform rotate-12" viewBox="0 0 240 240" fill="none">
+      <path d="M120 18 C155 22 205 55 212 110 C218 165 180 215 120 222 C60 215 22 165 28 110 C35 55 85 22 120 18 Z" fill="#4a7c59"></path>
+      <path d="M120 18 Q120 120 120 222" stroke="#faf6f0" stroke-width="2.5" stroke-linecap="round" opacity="0.65"></path>
+      <ellipse cx="146" cy="80" rx="5" ry="15" transform="rotate(35 146 80)" fill="#faf6f0" fill-opacity="0.9"></ellipse>
+      <ellipse cx="152" cy="120" rx="5" ry="18" transform="rotate(18 152 120)" fill="#faf6f0" fill-opacity="0.9"></ellipse>
+      <ellipse cx="94" cy="80" rx="5" ry="15" transform="rotate(-35 94 80)" fill="#faf6f0" fill-opacity="0.9"></ellipse>
+      <ellipse cx="88" cy="120" rx="5" ry="18" transform="rotate(-18 88 120)" fill="#faf6f0" fill-opacity="0.9"></ellipse>
+    </svg>
+
+    <svg class="absolute top-1/3 -left-16 w-56 h-56 text-primary opacity-[0.14] transform -rotate-45" viewBox="0 0 200 200" fill="none">
+      <path d="M100 20 C130 22 170 50 175 95 C180 140 150 180 100 185 C50 180 20 140 25 95 C30 50 70 22 100 20 Z" fill="#4a7c59"></path>
+      <path d="M100 20 Q100 100 100 185" stroke="#faf6f0" stroke-width="2" stroke-linecap="round" opacity="0.55"></path>
+      <ellipse cx="120" cy="70" rx="4" ry="12" transform="rotate(35 120 70)" fill="#faf6f0" fill-opacity="0.9"></ellipse>
+      <ellipse cx="80" cy="70" rx="4" ry="12" transform="rotate(-35 80 70)" fill="#faf6f0" fill-opacity="0.9"></ellipse>
+    </svg>
+
+    <svg class="absolute bottom-20 -right-12 w-72 h-72 text-primary opacity-[0.16] transform -rotate-12" viewBox="0 0 240 240" fill="none">
+      <path d="M120 18 C155 22 205 55 212 110 C218 165 180 215 120 222 C60 215 22 165 28 110 C35 55 85 22 120 18 Z" fill="#4a7c59"></path>
+      <path d="M120 18 Q120 120 120 222" stroke="#faf6f0" stroke-width="2.5" stroke-linecap="round" opacity="0.6"></path>
+      <ellipse cx="146" cy="80" rx="5" ry="15" transform="rotate(35 146 80)" fill="#faf6f0" fill-opacity="0.9"></ellipse>
+      <ellipse cx="94" cy="80" rx="5" ry="15" transform="rotate(-35 94 80)" fill="#faf6f0" fill-opacity="0.9"></ellipse>
+    </svg>
+
+    <svg class="absolute -bottom-8 -left-10 w-52 h-52 text-primary opacity-[0.15] transform rotate-25" viewBox="0 0 200 200" fill="none">
+      <path d="M100 20 C130 22 170 50 175 95 C180 140 150 180 100 185 C50 180 20 140 25 95 C30 50 70 22 100 20 Z" fill="#4a7c59"></path>
+      <path d="M100 20 Q100 100 100 185" stroke="#faf6f0" stroke-width="2" stroke-linecap="round" opacity="0.5"></path>
+    </svg>
+  </div>
+
+  <!-- Fixed Top Header (hidden on Lore view which uses its own editorial header) -->
+  <header id="appHeader" class="fixed top-0 inset-x-0 z-40 bg-surface/85 backdrop-blur-xl pt-safe border-b border-outline-variant/15">
+    <div class="h-16 px-6 flex items-center justify-between max-w-2xl mx-auto">
+      <span id="headerTitle" class="text-xl font-headline font-bold text-on-surface">Home</span>
+      <div class="flex items-center gap-2">
+        <button id="savedDrawerBtn" type="button" aria-label="View saved tips and guides" class="hidden relative h-9 px-3 rounded-full bg-surface-container-low text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1.5 text-xs font-bold shadow-sm">
+          <span class="material-symbols-outlined text-[16px] icon-filled text-primary">bookmarks</span>
+          <span id="savedCountLabel">0</span>
+        </button>
+        <button id="profileBtn" type="button" aria-label="Open botanical profile" class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm hover:opacity-90 transition-opacity">
+          <span class="material-symbols-outlined text-[18px]">person</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main View Container -->
+  <main id="appMain" class="flex flex-col relative w-full px-5 sm:px-6 pt-20 pb-28 flex-grow z-10">
+    <div id="viewRoot" class="w-full max-w-2xl mx-auto flex flex-col"></div>
+  </main>
+
+  <!-- Reusable Interactive Modal Overlay -->
+  <div id="modalBackdrop" class="fixed inset-0 z-50 hidden bg-on-surface/45 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div id="modalSheet" class="modal-animate w-full sm:max-w-lg max-h-[88dvh] bg-surface-container-low rounded-t-xl sm:rounded-xl shadow-2xl flex flex-col overflow-hidden">
+      <div class="px-5 py-4 border-b border-outline-variant/30 flex items-center justify-between gap-3 bg-surface-container-low">
+        <div class="min-w-0">
+          <span id="modalEyebrow" class="text-[11px] font-bold uppercase tracking-wider text-primary block">Details</span>
+          <h3 id="modalTitle" class="text-lg font-headline font-bold text-on-surface truncate">Title</h3>
+        </div>
+        <button id="closeModalBtn" type="button" aria-label="Close modal" class="w-9 h-9 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center hover:opacity-80 transition-opacity flex-shrink-0">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <div id="modalBody" class="overflow-y-auto p-5 flex flex-col gap-4"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBanner" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200 px-4 py-2.5 rounded-full bg-inverse-surface text-inverse-on-surface text-xs font-bold shadow-lg flex items-center gap-2 whitespace-nowrap">
+    <span id="toastIcon" class="material-symbols-outlined text-[16px] text-primary-fixed">check_circle</span>
+    <span id="toastMessage">Saved!</span>
+  </div>
+
+  <!-- Fixed Bottom Navigation -->
+  <nav id="bottomNav" class="fixed bottom-0 inset-x-0 z-40 pb-safe bg-surface/90 backdrop-blur-xl border-t border-outline-variant/20">
+    <div class="flex justify-around items-center h-20 px-2 sm:px-4 max-w-2xl mx-auto">
+      <a class="nav-tab-item flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface" data-tab="home" href="#home">
+        <span class="material-symbols-outlined nav-icon">home</span>
+        <span class="text-xs">Home</span>
+      </a>
+      <a class="nav-tab-item flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface" data-tab="stats" href="#stats">
+        <span class="material-symbols-outlined nav-icon">bar_chart</span>
+        <span class="text-xs">Stats</span>
+      </a>
+      <a class="nav-tab-item flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface" data-tab="diagnosis" href="#diagnosis">
+        <span class="material-symbols-outlined nav-icon">photo_camera</span>
+        <span class="text-xs">Diagnosis</span>
+      </a>
+      <a class="nav-tab-item flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface" data-tab="tips" href="#tips">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22V8"></path>
+          <path d="M12 8C12 4 8 3 5 4C4 7 6 11 12 11"></path>
+          <path d="M12 8C12 4 16 3 19 4C20 7 18 11 12 11"></path>
+        </svg>
+        <span class="text-xs">Tips</span>
+      </a>
+      <a class="nav-tab-item flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface" data-tab="lore" href="#lore">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+        </svg>
+        <span class="text-xs">Lore</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Application Scripts (classic sequential loading for file:// and HTTP compatibility) -->
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/views/home.js"></script>
+  <script src="js/views/stats.js"></script>
+  <script src="js/views/diagnosis.js"></script>
+  <script src="js/views/tips.js"></script>
+  <script src="js/views/lore.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

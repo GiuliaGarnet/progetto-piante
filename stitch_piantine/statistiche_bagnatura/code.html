@@ -1,0 +1,212 @@
+<!DOCTYPE html><html lang="en"><head></head><body class="bg-surface font-body text-on-surface flex flex-col min-h-screen"><svg class="inline-defs-container" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"></svg><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><style>@layer base{html,body{width:100vw;margin:0;padding:0;font-family:'Nunito Sans',sans-serif;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;600;700&amp;family=Nunito+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {"colors": {"on-secondary-fixed": "#1e1a13", "inverse-on-surface": "#f5f0e8", "primary-fixed-dim": "#8ecf9e", "surface-variant": "#e4e0d8", "on-primary-container": "#d8f0de", "on-secondary": "#ffffff", "surface-container-low": "#f5f1ea", "on-tertiary": "#ffffff", "primary-fixed": "#c8e8d0", "outline-variant": "#c4c8bc", "secondary-fixed-dim": "#d4ccbf", "secondary-fixed": "#f0e8db", "on-secondary-fixed-variant": "#4a4538", "outline": "#74796e", "tertiary-fixed": "#f8e0a8", "surface-container-lowest": "#ffffff", "on-primary-fixed": "#002110", "on-surface-variant": "#4a4e4a", "tertiary-fixed-dim": "#dcc48e", "on-error": "#ffffff", "tertiary-container": "#c4a66a", "on-surface": "#2e3230", "surface": "#faf6f0", "on-secondary-container": "#5e5548", "inverse-surface": "#2e3230", "surface-tint": "#4a7c59", "background": "#faf6f0", "secondary": "#6b6358", "primary-container": "#78a886", "error": "#b83230", "surface-container": "#f0ece4", "surface-container-highest": "#e4e0d8", "inverse-primary": "#8ecf9e", "on-primary": "#ffffff", "on-tertiary-fixed-variant": "#554020", "on-error-container": "#690005", "on-background": "#2e3230", "tertiary": "#705c30", "on-tertiary-container": "#554020", "on-tertiary-fixed": "#221a05", "surface-bright": "#faf6f0", "surface-container-high": "#eae6de", "primary": "#4a7c59", "error-container": "#ffdad8", "surface-dim": "#dbd7cf", "on-primary-fixed-variant": "#2a6038", "secondary-container": "#f0e8db"}, "borderRadius": {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"}, "fontFamily": {"headline": ["Literata"], "display": ["Literata"], "body": ["Nunito Sans"], "label": ["Nunito Sans"]}}}};</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<div aria-hidden="true" class="fixed inset-0 pointer-events-none overflow-hidden select-none" style="pointer-events: none; z-index: 0;"><!-- Top-Right Translucent Soft Leaf Watermark -->
+<svg class="absolute -top-10 -right-12 w-64 h-64 md:w-80 md:h-80 pointer-events-none select-none" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity: 0.18;">
+  <g transform="rotate(18 160 160)">
+    <path d="M160 25 C205 28 255 70 258 140 C260 155 250 165 230 158 C208 150 198 168 213 181 C232 198 234 210 212 225 C190 240 176 232 171 214 C166 191 152 196 155 218 C158 240 148 252 135 255 C122 252 112 240 115 218 C118 196 104 191 99 214 C94 232 80 240 58 225 C36 210 38 198 57 181 C72 168 62 150 40 158 C20 165 10 155 12 140 C15 70 65 28 110 25 Z" fill="#4A7C59"></path>
+    <path d="M135 25 Q137 140 135 260" stroke="#FAF6F0" stroke-width="2.5" stroke-linecap="round" opacity="0.6"></path>
+    <path d="M135 70 Q168 78 205 90" stroke="#FAF6F0" stroke-width="1.5" stroke-linecap="round" opacity="0.5"></path>
+    <path d="M135 70 Q102 78 65 90" stroke="#FAF6F0" stroke-width="1.5" stroke-linecap="round" opacity="0.5"></path>
+    <path d="M135 115 Q172 125 212 140" stroke="#FAF6F0" stroke-width="1.5" stroke-linecap="round" opacity="0.5"></path>
+    <path d="M135 115 Q98 125 58 140" stroke="#FAF6F0" stroke-width="1.5" stroke-linecap="round" opacity="0.5"></path>
+    <!-- Fenestrations -->
+    <ellipse cx="112" cy="98" rx="7" ry="19" transform="rotate(-28 112 98)" fill="#FAF6F0"></ellipse>
+    <ellipse cx="162" cy="98" rx="7" ry="19" transform="rotate(28 162 98)" fill="#FAF6F0"></ellipse>
+    <ellipse cx="104" cy="142" rx="6" ry="17" transform="rotate(-36 104 142)" fill="#FAF6F0"></ellipse>
+    <ellipse cx="168" cy="142" rx="6" ry="17" transform="rotate(36 168 142)" fill="#FAF6F0"></ellipse>
+  </g>
+</svg>
+
+<!-- Mid-Left Gentle Botanical Watermark -->
+<svg class="absolute top-1/3 -left-14 w-52 h-52 pointer-events-none select-none" viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity: 0.14;">
+  <g transform="rotate(45 140 140)">
+    <path d="M140 20 C182 24 228 60 231 125 C233 138 225 148 206 142 C186 135 177 151 190 163 C208 178 210 190 189 204 C168 218 156 211 151 194 C146 173 133 178 136 198 C139 218 129 231 117 234 C104 231 95 218 97 198 C100 178 86 173 82 194 C77 211 65 218 43 204 C22 190 24 178 42 163 C55 151 47 135 26 142 C8 148 0 138 2 125 C5 60 51 24 93 20 Z" fill="#4A7C59"></path>
+    <path d="M117 20 Q119 130 117 240" stroke="#FAF6F0" stroke-width="2" stroke-linecap="round" opacity="0.55"></path>
+    <ellipse cx="96" cy="90" rx="6" ry="15" transform="rotate(-28 96 90)" fill="#FAF6F0"></ellipse>
+    <ellipse cx="144" cy="90" rx="6" ry="15" transform="rotate(28 144 90)" fill="#FAF6F0"></ellipse>
+  </g>
+</svg>
+
+<!-- Bottom-Right Soft Botanical Watermark -->
+<svg class="absolute bottom-20 -right-10 w-64 h-64 md:w-76 md:h-76 pointer-events-none select-none" viewBox="0 0 290 290" fill="none" xmlns="http://www.w3.org/2000/svg" style="transform: scaleX(-1); opacity: 0.16;">
+  <g transform="rotate(-25 145 145)">
+    <path d="M144 20 C192 24 244 64 247 135 C249 150 240 160 220 153 C198 145 189 162 204 176 C224 193 226 205 203 221 C180 236 166 228 161 209 C155 186 141 191 144 214 C147 236 136 249 123 252 C109 249 98 236 102 214 C105 191 91 186 86 209 C81 228 67 236 44 221 C21 205 23 193 43 176 C58 162 48 145 26 153 C6 160 -2 150 0 135 C3 64 57 24 102 20 Z" fill="#4A7C59"></path>
+    <path d="M123 20 Q126 135 123 260" stroke="#FAF6F0" stroke-width="2.5" stroke-linecap="round" opacity="0.6"></path>
+    <ellipse cx="100" cy="94" rx="6.5" ry="17" transform="rotate(-28 100 94)" fill="#FAF6F0"></ellipse>
+    <ellipse cx="150" cy="94" rx="6.5" ry="17" transform="rotate(28 150 94)" fill="#FAF6F0"></ellipse>
+  </g>
+</svg>
+
+<!-- Bottom-Left Soft Accent Watermark -->
+<svg class="absolute -bottom-6 -left-12 w-60 h-60 pointer-events-none select-none" viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity: 0.15;">
+  <g transform="rotate(35 140 140)">
+    <path d="M138 20 C182 24 230 62 233 128 C235 142 227 152 208 146 C188 139 179 155 193 167 C211 182 213 194 191 209 C170 224 157 216 152 198 C147 176 134 181 137 203 C140 224 130 236 118 239 C105 236 96 224 99 203 C102 181 88 176 83 198 C78 216 65 224 44 209 C23 194 25 182 43 167 C57 155 48 139 27 146 C8 152 0 142 2 128 C5 62 53 24 96 20 Z" fill="#4A7C59"></path>
+    <path d="M118 20 Q120 130 118 245" stroke="#FAF6F0" stroke-width="2.2" stroke-linecap="round" opacity="0.6"></path>
+    <ellipse cx="96" cy="92" rx="6" ry="16" transform="rotate(-28 96 92)" fill="#FAF6F0"></ellipse>
+    <ellipse cx="146" cy="92" rx="6" ry="16" transform="rotate(28 146 92)" fill="#FAF6F0"></ellipse>
+  </g>
+</svg></div><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe"><div class="h-16 px-6 flex items-center justify-between"><span class="text-xl font-headline font-bold text-on-surface">Stats</span><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex flex-col relative w-full px-6 pt-16 pb-24 flex-grow z-10"><div class="flex flex-col w-full pb-8">
+<!-- Top Summary / Intro Banner -->
+<div class="mb-6 bg-surface-container-low p-6 rounded-xl flex items-center justify-between shadow-sm">
+<div>
+<span class="text-xs uppercase tracking-wider font-bold text-primary">Monthly Overview</span>
+<h2 class="text-2xl font-headline font-bold text-on-surface mt-1">Your garden is thriving</h2>
+<p class="text-sm text-on-surface-variant mt-1">Average humidity is ideal at 74% this week.</p>
+</div>
+<div class="w-14 h-14 rounded-full bg-primary-fixed flex items-center justify-center shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-primary"><path d="M12 22V8"></path><path d="M12 8C12 4 8 3 5 4C4 7 6 11 12 11"></path><path d="M12 8C12 4 16 3 19 4C20 7 18 11 12 11"></path></svg></div>
+</div>
+<!-- Weekly Watering Frequency Chart -->
+<div class="mb-6 bg-surface-container-low p-6 rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">water_drop</span>
+<h3 class="font-headline font-bold text-lg text-on-surface">Watering Frequency</h3>
+</div>
+<span class="text-xs font-bold text-on-surface-variant bg-surface-container px-2.5 py-1 rounded-full">Last 7 days</span>
+</div>
+<p class="text-xs text-on-surface-variant mb-6">Comparison between water given (ml) and target goal.</p>
+<!-- Custom Bar Chart Simulation -->
+<div class="flex items-end justify-between h-40 gap-3 pt-4 px-2">
+<!-- Mon -->
+<div class="flex flex-col items-center flex-1 gap-2 h-full justify-end">
+<div class="w-full bg-primary-fixed rounded-t-lg transition-all duration-500 hover:bg-primary" style="height: 40%;"></div>
+<span class="text-xs text-on-surface-variant font-medium">Mon</span>
+</div>
+<!-- Tue -->
+<div class="flex flex-col items-center flex-1 gap-2 h-full justify-end">
+<div class="w-full bg-primary rounded-t-lg transition-all duration-500 hover:bg-primary" style="height: 75%;"></div>
+<span class="text-xs text-on-surface-variant font-medium">Tue</span>
+</div>
+<!-- Wed -->
+<div class="flex flex-col items-center flex-1 gap-2 h-full justify-end">
+<div class="w-full bg-surface-container rounded-t-lg transition-all duration-500" style="height: 20%;"></div>
+<span class="text-xs text-on-surface-variant font-medium">Wed</span>
+</div>
+<!-- Thu -->
+<div class="flex flex-col items-center flex-1 gap-2 h-full justify-end">
+<div class="w-full bg-primary rounded-t-lg transition-all duration-500 hover:bg-primary-container" style="height: 90%;"></div>
+<span class="text-xs text-on-surface-variant font-medium">Thu</span>
+</div>
+<!-- Fri -->
+<div class="flex flex-col items-center flex-1 gap-2 h-full justify-end">
+<div class="w-full bg-surface-container rounded-t-lg transition-all duration-500" style="height: 30%;"></div>
+<span class="text-xs text-on-surface-variant font-medium">Fri</span>
+</div>
+<!-- Sat -->
+<div class="flex flex-col items-center flex-1 gap-2 h-full justify-end">
+<div class="w-full bg-primary rounded-t-lg transition-all duration-500" style="height: 60%;"></div>
+<span class="text-xs text-on-surface-variant font-medium">Sat</span>
+</div>
+<!-- Sun -->
+<div class="flex flex-col items-center flex-1 gap-2 h-full justify-end">
+<div class="w-full bg-primary-fixed rounded-t-lg transition-all duration-500" style="height: 50%;"></div>
+<span class="text-xs text-on-surface-variant font-medium">Sun</span>
+</div>
+</div>
+</div>
+<!-- Two Column Metrics Grid -->
+<div class="grid grid-cols-2 gap-4 mb-6">
+<!-- Humidity Level -->
+<div class="bg-surface-container-low p-5 rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-3">
+<span class="text-xs font-bold uppercase tracking-wider text-secondary">Soil Moisture</span>
+<span class="material-symbols-outlined text-primary text-xl">humidity_percentage</span>
+</div>
+<div class="my-2">
+<span class="text-3xl font-headline font-bold text-on-surface">74%</span>
+<p class="text-xs text-primary font-medium mt-1">Optimal for indoors</p>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden mt-2">
+<div class="bg-primary h-full rounded-full" style="width: 74%;"></div>
+</div>
+</div>
+<!-- Happy Plants Badge Card -->
+<div class="bg-surface-container-low p-5 rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-4 -bottom-4 opacity-10 text-tertiary">
+<span class="material-symbols-outlined text-8xl" style="font-variation-settings: &quot;FILL&quot; 1;">military_tech</span>
+</div>
+<div class="flex items-center justify-between mb-3">
+<span class="text-xs font-bold uppercase tracking-wider text-tertiary">Achievement</span>
+<span class="material-symbols-outlined text-tertiary text-xl" style="font-variation-settings: &quot;FILL&quot; 1;">military_tech</span>
+</div>
+<div class="my-2 z-10">
+<h4 class="font-headline font-bold text-lg text-on-surface">Happy Plant</h4>
+<p class="text-xs text-on-surface-variant mt-1">Badge unlocked for 12 consecutive care days.</p>
+</div>
+<div class="mt-3 z-10">
+<span class="inline-flex items-center gap-1 text-xs font-bold text-tertiary bg-tertiary-fixed px-2.5 py-1 rounded-full">
+<span class="material-symbols-outlined text-xs">verified</span> Level 3
+        </span>
+</div>
+</div>
+</div>
+<!-- Upcoming Scheduled Waterings -->
+<div class="bg-surface-container-low p-6 rounded-xl shadow-sm mb-6">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">event_upcoming</span>
+<h3 class="font-headline font-bold text-lg text-on-surface">Upcoming Watering</h3>
+</div>
+<span class="text-xs text-primary font-bold">View all</span>
+</div>
+<div class="space-y-3">
+<!-- Item 1 -->
+<div class="flex items-center justify-between p-3.5 bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/30">
+<div class="flex items-center gap-3.5">
+<div class="w-14 h-14 rounded-xl bg-cover bg-center shrink-0 shadow-sm ring-1 ring-black/5 overflow-hidden" data-alt="Monstera Deliciosa with glossy green split leaves in a terracotta pot, soft warm indoor lighting, earthy tones." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCcT0rNL9QsL3pG-KUTysHqAIiRnoVGVWnqWIeX6KXIhuTYYujpWsKJKgmJshPJ9nIMY4leVBlG-NMW0Gp2l07rdWIJWiV2JpKhtTNckPsDEeT5VCteSN8Zz6_YzOZRBR37idwxEBjvk4qyjkzKlDdzU-KCrEivFLrXvWdDwAGqbB-6G0Kknz7sAYpgtSpLaE2LZd0ugqIqrob-EKTgZgl-uUZS3EuzUStfPyVhPU8&quot;);"></div>
+<div>
+<h4 class="text-sm font-bold text-on-surface leading-snug">Monstera Deliciosa</h4>
+<p class="text-xs text-on-surface-variant font-medium mt-0.5">In 2 days • 250ml</p>
+</div>
+</div>
+<button class="bg-secondary-container text-on-secondary-container text-xs font-bold px-3.5 py-2 rounded-lg hover:bg-primary hover:text-on-primary transition-all shrink-0">Water now</button>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center justify-between p-3.5 bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/30">
+<div class="flex items-center gap-3.5">
+<div class="w-14 h-14 rounded-xl bg-cover bg-center shrink-0 shadow-sm ring-1 ring-black/5 overflow-hidden" data-alt="Pothos plant with cascading heart-shaped green leaves trailing down a wooden shelf, warm sunlight." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAGZ3TyHHQUNQryNlTaqQCTJITEDMEQctIWp7Ko0sx8kaNgmx_LvvIuPPBXCe1qTOu_4AFlchO3_XNvWYRGhzSZj0CM-xzBFVPOuKEykTFjyMQOd_6R2fzpECxwNG7VjHRJa11hKF4ng178h2gJ35lhQ6IYvuKHLx4QeEBGZZg49rdSm8LrMnj4mp3X1INZP7NDLwiDM_bMIgRZuANO96oTgTdmOkLoRh-i43xc3y4&quot;);"></div>
+<div>
+<h4 class="text-sm font-bold text-on-surface leading-snug">Pothos Aureus</h4>
+<p class="text-xs text-on-surface-variant font-medium mt-0.5">In 4 days • 150ml</p>
+</div>
+</div>
+<button class="bg-secondary-container text-on-secondary-container text-xs font-bold px-3.5 py-2 rounded-lg hover:bg-primary hover:text-on-primary transition-all shrink-0">Water now</button>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center justify-between p-3.5 bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/30">
+<div class="flex items-center gap-3.5">
+<div class="w-14 h-14 rounded-xl bg-cover bg-center shrink-0 shadow-sm ring-1 ring-black/5 overflow-hidden" data-alt="Ficus Lyrata fiddle-leaf fig tree standing tall in a bright cozy living room with neutral cream walls." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCp8oGLG70bAcuTjHGZYm7gPuH61pbvcO2Szaof_XUzWSTILMstXnencbrOlSuZIf1UrFF2kUDz4UMWe6G864Lkot-48BbVenyK5IYtcpR4Z29P2R4R_SvKs-Y6BWRDYz4-QyfRtSgWo9KJ3OafxkxSI871-mf8_rsNE-u6Kpl2l6xhMeFzfXZhPbGM35DMvbYDokAr-CEkdpIGVZj_nmnFypPufGld_lc-oGmvcdc&quot;);"></div>
+<div>
+<h4 class="text-sm font-bold text-on-surface leading-snug">Ficus Lyrata</h4>
+<p class="text-xs text-on-surface-variant font-medium mt-0.5">Tomorrow • 400ml</p>
+</div>
+</div>
+<button class="bg-secondary-container text-on-secondary-container text-xs font-bold px-3.5 py-2 rounded-lg hover:bg-primary hover:text-on-primary transition-all shrink-0">Water now</button>
+</div>
+</div>
+</div>
+<!-- Delightful Tip Card -->
+<div class="bg-tertiary-fixed/30 p-5 rounded-xl flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-tertiary-container flex items-center justify-center shrink-0 text-on-tertiary-container mt-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-on-tertiary-container"><path d="M12 22V8"></path><path d="M12 8C12 4 8 3 5 4C4 7 6 11 12 11"></path><path d="M12 8C12 4 16 3 19 4C20 7 18 11 12 11"></path></svg></div>
+<div>
+<h4 class="text-sm font-headline font-bold text-on-surface">Botanist Tip</h4>
+<p class="text-xs text-on-surface-variant mt-1 leading-relaxed">
+        Use room temperature water to avoid shocking the roots of your tropical plants during morning watering.
+      </p>
+</div>
+</div>
+</div></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-20 px-4"><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all select-none" data-path="home" href="#" style="-webkit-tap-highlight-color: transparent; cursor: pointer; user-select: none; touch-action: manipulation; transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1); transform: scale(1);" onpointerdown="this.style.transform='scale(0.88)'" onpointerup="this.style.transform='scale(1)'" onpointerleave="this.style.transform='scale(1)'"><span class="material-symbols-outlined transition-transform duration-200">home</span><span class="text-xs">Home</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-1 w-16 h-16 transition-all text-primary font-bold select-none" data-path="statistiche" href="#" style="-webkit-tap-highlight-color: transparent; cursor: pointer; user-select: none; touch-action: manipulation; transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);" onpointerdown="this.style.transform='scale(0.88)'" onpointerup="this.style.transform='scale(1)'" onpointerleave="this.style.transform='scale(1)'"><span class="material-symbols-outlined transition-transform duration-200">bar_chart</span><span class="text-xs">Stats</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all select-none" data-path="diagnosi-foto" href="#" style="-webkit-tap-highlight-color: transparent; cursor: pointer; user-select: none; touch-action: manipulation; transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);" onpointerdown="this.style.transform='scale(0.88)'" onpointerup="this.style.transform='scale(1)'" onpointerleave="this.style.transform='scale(1)'"><span class="material-symbols-outlined transition-transform duration-200">photo_camera</span><span class="text-xs">Diagnosis</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all select-none" data-path="consigli" href="#" style="-webkit-tap-highlight-color: transparent; cursor: pointer; user-select: none; touch-action: manipulation; transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);" onpointerdown="this.style.transform='scale(0.88)'; var s=this.querySelector('svg'); if(s) s.style.transform='scale(1.18) translateY(-2px) rotate(-4deg)';" onpointerup="this.style.transform='scale(1)'; var s=this.querySelector('svg'); if(s) s.style.transform='none';" onpointerleave="this.style.transform='scale(1)'; var s=this.querySelector('svg'); if(s) s.style.transform='none';"><svg class="w-6 h-6 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"></path><path d="M12 8C12 4 8 3 5 4C4 7 6 11 12 11"></path><path d="M12 8C12 4 16 3 19 4C20 7 18 11 12 11"></path></svg><span class="text-xs">Tips</span></a><a class="flex flex-col items-center justify-center gap-1 w-16 h-16 text-on-surface-variant hover:text-on-surface transition-all select-none" data-path="lore" href="#" style="-webkit-tap-highlight-color: transparent; cursor: pointer; user-select: none; touch-action: manipulation; transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);" onpointerdown="this.style.transform='scale(0.88)'" onpointerup="this.style.transform='scale(1)'" onpointerleave="this.style.transform='scale(1)'"><svg class="w-6 h-6 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg><span class="text-xs">Lore</span></a></div></nav>
+
+
+
+
+
+
+
+
+
+</body></html>
